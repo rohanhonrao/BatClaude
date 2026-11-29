@@ -8664,5 +8664,86 @@
   },
   "piroberta": {
     "checkedAt": "2026-11-28T14:53:43.314Z"
+  },
+  "jason mraz": {
+    "checkedAt": "2026-11-29T14:56:44.116Z",
+    "wiki": "https://en.wikipedia.org/wiki/Jason_Mraz",
+    "blurb": "Jason Thomas Mraz is an American singer-songwriter and guitarist.",
+    "descriptor": "American singer-songwriter (born 1977)"
+  },
+  "norm lewis": {
+    "checkedAt": "2026-11-29T14:56:44.393Z",
+    "wiki": "https://en.wikipedia.org/wiki/Norm_Lewis",
+    "blurb": "Norm Lewis is an American actor and baritone singer.",
+    "descriptor": "American actor, singer (born 1963)"
+  },
+  "r3hab": {
+    "checkedAt": "2026-11-29T14:56:45.206Z",
+    "wiki": "https://en.wikipedia.org/wiki/R3hab",
+    "blurb": "Fadil El Ghoul, known by his stage name R3hab, is a Dutch-Moroccan DJ and record producer.",
+    "descriptor": "Dutch-Moroccan DJ and record producer"
+  },
+  "telescreens": {
+    "checkedAt": "2026-11-29T14:56:45.421Z",
+    "descriptor": "group"
+  },
+  "vandelux": {
+    "checkedAt": "2026-11-29T14:56:47.826Z"
+  },
+  "otay onii": {
+    "checkedAt": "2026-11-29T14:56:49.967Z"
+  },
+  "yelawolf": {
+    "checkedAt": "2026-11-29T14:56:51.406Z",
+    "genres": [
+      "hip hop",
+      "dirty south"
+    ],
+    "descriptor": "US rapper"
+  },
+  "louis hayes": {
+    "checkedAt": "2026-11-29T14:56:52.902Z"
+  },
+  "glenn jones": {
+    "checkedAt": "2026-11-29T14:56:54.316Z",
+    "genres": [
+      "r&b",
+      "soul"
+    ],
+    "descriptor": "soul singer"
+  },
+  "johnathan blake": {
+    "checkedAt": "2026-11-29T14:56:57.807Z",
+    "genres": [
+      "jazz",
+      "post-bop"
+    ],
+    "descriptor": "US artist"
+  },
+  "dynamic duo": {
+    "checkedAt": "2026-11-29T14:56:59.264Z",
+    "genres": [
+      "hip hop",
+      "pop rap"
+    ],
+    "descriptor": "Korean hip hop"
+  },
+  "maddix": {
+    "checkedAt": "2026-11-29T14:57:00.753Z",
+    "wiki": "https://en.wikipedia.org/wiki/Maddix_(DJ)",
+    "blurb": "Pablo Rindt, professionally known as Maddix, is a Dutch electronic dance music producer and DJ.",
+    "descriptor": "Dutch DJ, producer and remixer (born 1990)"
+  },
+  "theo croker": {
+    "checkedAt": "2026-11-29T14:57:02.642Z",
+    "wiki": "https://en.wikipedia.org/wiki/Theo_Croker",
+    "blurb": "Theodore Lee Croker is an American jazz trumpeter, composer, producer and vocalist.",
+    "descriptor": "American jazz trumpeter, composer, and vocalist (born 1985)"
+  },
+  "dead boys": {
+    "checkedAt": "2026-11-29T14:57:02.857Z",
+    "wiki": "https://en.wikipedia.org/wiki/Dead_Boys",
+    "blurb": "The Dead Boys were an American punk rock band from Cleveland, Ohio.",
+    "descriptor": "American punk rock band"
   }
 }
