@@ -5302,10 +5302,12 @@
     "descriptor": "American rock band"
   },
   "audien": {
-    "checkedAt": "2026-09-25T21:05:34.859Z",
-    "wiki": "https://en.wikipedia.org/wiki/Audien",
-    "blurb": "Nathaniel \"Nate\" Rathbun, better known under his stage name Audien, is an American DJ and electronic music producer.",
-    "descriptor": "American DJ and producer"
+    "checkedAt": "2026-11-30T05:22:49.805Z",
+    "genres": [
+      "progressive house",
+      "trance"
+    ],
+    "descriptor": "American DJ & producer Nate Rathbun"
   },
   "elena pinderhughes": {
     "checkedAt": "2026-09-25T21:05:35.088Z",
@@ -8745,5 +8747,47 @@
     "wiki": "https://en.wikipedia.org/wiki/Dead_Boys",
     "blurb": "The Dead Boys were an American punk rock band from Cleveland, Ohio.",
     "descriptor": "American punk rock band"
+  },
+  "anam": {
+    "checkedAt": "2026-11-30T05:22:45.190Z",
+    "wiki": "https://en.wikipedia.org/wiki/Anjunabeats",
+    "blurb": "Anjunabeats is a British record label started in 2000 by producers Jonathan \"Jono\" Grant and Paavo Siljamäki of Above & Beyond.",
+    "descriptor": "British record label"
+  },
+  "luh kel": {
+    "checkedAt": "2026-11-30T05:22:45.439Z",
+    "wiki": "https://en.wikipedia.org/wiki/Luh_Kel",
+    "blurb": "Turran Coleman, known professionally as Luh Kel, is an American singer and rapper.",
+    "descriptor": "American singer and rapper"
+  },
+  "one of nine": {
+    "checkedAt": "2026-11-30T05:22:45.653Z",
+    "wiki": "https://en.wikipedia.org/wiki/Deuce_(musician)",
+    "blurb": "Aron Erlichman, better known by his stage name Deuce, is an American rapper, music producer and guitarist.",
+    "descriptor": "American musician (born 1983)"
+  },
+  "monsune": {
+    "checkedAt": "2026-11-30T05:22:47.987Z",
+    "wiki": "https://en.wikipedia.org/wiki/Monsune",
+    "blurb": "Scott Zhang, performing under the stage name Monsune, is a Canadian indie pop and synthpop musician from Toronto, Ontario.",
+    "descriptor": "Canadian indie pop musician"
+  },
+  "taiki nulight": {
+    "checkedAt": "2026-11-30T05:22:48.202Z",
+    "wiki": "https://en.wikipedia.org/wiki/Secondcity",
+    "blurb": "Rowan Harrington, better known by his artist name Secondcity, is a British DJ and record producer, best known for his song \"I Wanna Feel\", which peaked at number one on the UK Singles Chart.",
+    "descriptor": "Musical artist"
+  },
+  "ship wrek": {
+    "checkedAt": "2026-11-30T05:22:48.933Z",
+    "wiki": "https://en.wikipedia.org/wiki/So_Far_So_Good_(The_Chainsmokers_album)",
+    "blurb": "So Far So Good is the fourth studio album by American DJ and production duo the Chainsmokers.",
+    "descriptor": "2022 studio album by The Chainsmokers"
+  },
+  "lyle lovett": {
+    "checkedAt": "2026-11-30T05:22:49.150Z",
+    "wiki": "https://en.wikipedia.org/wiki/Lyle_Lovett",
+    "blurb": "Lyle Pearce Lovett is an American country singer-songwriter and actor.",
+    "descriptor": "American country singer (born 1957)"
   }
 }
