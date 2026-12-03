@@ -5,6 +5,12 @@
     "blurb": "The Red Pheasant Cree Nation is a Plains Cree First Nations band government in the Canadian province of Saskatchewan.",
     "descriptor": "Plains Cree in Saskatchewan Canada"
   },
+  "454": {
+    "checkedAt": "2026-12-03T14:22:27.163Z",
+    "wiki": "https://en.wikipedia.org/wiki/Jeff_Caxide",
+    "blurb": "Jeff Caxide is an American bassist, best known for his time with post-metal band Isis, of which he was a founding member and present until its dissolution in 2010.",
+    "descriptor": "American bassist"
+  },
   "angine de poitrine": {
     "checkedAt": "2026-10-25T02:40:52.525Z",
     "genres": [
@@ -6405,34 +6411,26 @@
     "descriptor": "US group"
   },
   "bill cunliffe": {
-    "checkedAt": "2026-10-18T10:17:55.783Z",
-    "wiki": "https://en.wikipedia.org/wiki/Bill_Cunliffe",
-    "blurb": "William Henry Cunliffe Jr.",
-    "descriptor": "American jazz pianist and composer"
+    "checkedAt": "2026-12-03T14:22:46.563Z"
   },
   "the neon queen": {
-    "checkedAt": "2026-10-18T10:17:56.384Z",
-    "wiki": "https://en.wikipedia.org/wiki/Queen_of_Hearts_(musician)",
-    "blurb": "Elizabeth Morphew, known professionally as Queen of Hearts, is an English electronic music artist.",
-    "descriptor": "English electronic music artist"
+    "checkedAt": "2026-12-03T14:22:47.985Z",
+    "descriptor": "ABBA mashup tribute group"
   },
   "john medeski": {
-    "checkedAt": "2026-10-18T10:17:57.383Z",
-    "wiki": "https://en.wikipedia.org/wiki/John_Medeski",
-    "blurb": "Anthony John Medeski is an American jazz keyboard player and composer.",
-    "descriptor": "American jazz keyboardist and composer"
+    "checkedAt": "2026-12-03T14:22:49.432Z"
   },
   "mary j blige": {
-    "checkedAt": "2026-10-18T10:17:57.597Z",
-    "wiki": "https://en.wikipedia.org/wiki/Mary_J._Blige",
-    "blurb": "Mary Jane Blige is an American singer, songwriter, actress, and entrepreneur.",
-    "descriptor": "American singer and actress (born 1971)"
+    "checkedAt": "2026-12-03T14:22:50.852Z",
+    "genres": [
+      "r&b",
+      "contemporary r&b"
+    ],
+    "descriptor": "US artist"
   },
   "ian asher": {
-    "checkedAt": "2026-10-18T10:17:57.810Z",
-    "wiki": "https://en.wikipedia.org/wiki/Moonlight_(Ian_Asher%2C_SB19_and_Terry_Zhong_song)",
-    "blurb": "\"Moonlight\" is a song by the American record producer Ian Asher, Filipino boy band SB19, and Chinese record producer Terry Zhong.",
-    "descriptor": "2024 single"
+    "checkedAt": "2026-12-03T14:22:52.304Z",
+    "descriptor": "EDM DJ & producer"
   },
   "bad bunny": {
     "checkedAt": "2026-10-18T15:18:00.287Z",
@@ -8793,5 +8791,62 @@
     "wiki": "https://en.wikipedia.org/wiki/Bob_Moses_(musician)",
     "blurb": "Robert Laurence Moses is an American jazz drummer.",
     "descriptor": "American jazz drummer (born 1948)"
+  },
+  "massa nera": {
+    "checkedAt": "2026-12-03T14:22:26.637Z",
+    "wiki": "https://en.wikipedia.org/wiki/Vermentino_nero",
+    "blurb": "Vermentino nero is a red Italian wine grape variety that is predominantly grown in province of Massa-Carrara in Tuscany.",
+    "descriptor": "Variety of grape"
+  },
+  "dj exotic": {
+    "checkedAt": "2026-12-03T14:22:27.867Z",
+    "wiki": "https://en.wikipedia.org/wiki/Andy_Fletcher_(musician)",
+    "blurb": "Andrew John Fletcher, also known as Fletch, was an English musician and founding member of the electronic band Depeche Mode.",
+    "descriptor": "English musician (1961–2022)"
+  },
+  "emo night brooklyn": {
+    "checkedAt": "2026-12-03T14:22:28.451Z"
+  },
+  "matias aguayo": {
+    "checkedAt": "2026-12-03T14:22:30.400Z",
+    "descriptor": "DE artist"
+  },
+  "louie devito": {
+    "checkedAt": "2026-12-03T14:22:31.846Z",
+    "descriptor": "US artist"
+  },
+  "new year s eve": {
+    "checkedAt": "2026-12-03T14:22:33.289Z"
+  },
+  "spike wilner": {
+    "checkedAt": "2026-12-03T14:22:34.709Z"
+  },
+  "gian perez": {
+    "checkedAt": "2026-12-03T14:22:36.136Z"
+  },
+  "leah hennessy": {
+    "checkedAt": "2026-12-03T14:22:37.577Z"
+  },
+  "so impartial": {
+    "checkedAt": "2026-12-03T14:22:38.998Z",
+    "descriptor": "artist"
+  },
+  "the hot toddies": {
+    "checkedAt": "2026-12-03T14:22:40.451Z"
+  },
+  "pasquale grasso trio": {
+    "checkedAt": "2026-12-03T14:22:41.872Z"
+  },
+  "lake street dive": {
+    "checkedAt": "2026-12-03T14:22:43.335Z",
+    "genres": [
+      "indie pop",
+      "soul"
+    ],
+    "descriptor": "US group"
+  },
+  "classic stones live": {
+    "checkedAt": "2026-12-03T14:22:44.807Z",
+    "descriptor": "Rolling Stones tribute band with Keith Call & Bernie Bollendorf"
   }
 }
