@@ -6469,71 +6469,56 @@
     "descriptor": "Musical artist"
   },
   "steven maglio": {
-    "checkedAt": "2026-10-20T10:51:52.025Z",
+    "checkedAt": "2026-12-04T20:16:59.761Z",
     "wiki": "https://en.wikipedia.org/wiki/Joe_Keery",
     "blurb": "Joseph David Keery, also known by his musical stage name Djo, is an American actor, singer, musician, and songwriter.",
     "descriptor": "American actor and musician (born 1992)"
   },
   "justin robinson": {
-    "checkedAt": "2026-10-20T10:51:54.133Z",
+    "checkedAt": "2026-12-04T20:17:00.657Z",
     "wiki": "https://en.wikipedia.org/wiki/Justin_Robinson_(musician)",
     "blurb": "Justin Robinson is an American jazz alto saxophonist.",
     "descriptor": "American saxophonist (born 1968)"
   },
   "son of jacob": {
-    "checkedAt": "2026-10-20T10:51:56.767Z",
+    "checkedAt": "2026-12-04T20:17:01.904Z",
     "wiki": "https://en.wikipedia.org/wiki/Harry_Vanda",
     "blurb": "Johannes Hendrikus Jacob van den Berg, better known as Harry Vanda, is a Dutch-Australian singer, musician, songwriter and record producer.",
     "descriptor": "Australian musician (born 1946)"
   },
   "mike davis": {
-    "checkedAt": "2026-10-20T10:51:59.238Z",
-    "descriptor": "UK production music"
+    "checkedAt": "2026-12-04T20:17:02.722Z",
+    "wiki": "https://en.wikipedia.org/wiki/Paul_McCartney's_band",
+    "blurb": "Paul McCartney has been accompanied live and in the studio by various musicians since the breakup of Wings in 1981.",
+    "descriptor": "Studio and touring band of Paul McCartney"
   },
   "gabrielle cavassa": {
-    "checkedAt": "2026-10-20T10:52:01.795Z",
-    "wiki": "https://en.wikipedia.org/wiki/Gabrielle_Cavassa",
-    "blurb": "Gabrielle Cavassa is an American jazz vocalist.",
-    "descriptor": "American jazz singer (born 1994)"
+    "checkedAt": "2026-12-04T20:17:03.494Z",
+    "genres": [
+      "jazz"
+    ],
+    "descriptor": "artist"
   },
   "lael neale": {
-    "checkedAt": "2026-10-20T10:52:02.066Z",
-    "wiki": "https://en.wikipedia.org/wiki/Lael_Neale",
-    "blurb": "Lael Sinclair Neale is an American indie rock musician from Virginia.",
-    "descriptor": "American indie rock musician"
+    "checkedAt": "2026-12-04T20:17:05.419Z"
   },
   "lawrence trailer": {
-    "checkedAt": "2026-10-20T10:52:02.338Z",
-    "wiki": "https://en.wikipedia.org/wiki/Mates_of_State",
-    "blurb": "Mates of State are an American indie pop duo, active since 1997.",
-    "descriptor": "American indie pop duo"
+    "checkedAt": "2026-12-04T20:17:06.879Z"
   },
   "richard thompson": {
-    "checkedAt": "2026-10-20T10:52:03.310Z",
-    "wiki": "https://en.wikipedia.org/wiki/Richard_Thompson_(musician)",
-    "blurb": "Richard Thompson is an English songwriter, musician, singer and record producer.",
-    "descriptor": "English singer-songwriter and guitarist (born 1949)"
+    "checkedAt": "2026-12-04T20:17:08.342Z"
   },
   "wicked in concert": {
-    "checkedAt": "2026-10-20T10:52:03.842Z"
+    "checkedAt": "2026-12-04T20:17:09.800Z"
   },
   "benny green": {
-    "checkedAt": "2026-10-20T10:52:06.885Z",
-    "genres": [
-      "jazz",
-      "post-bop"
-    ],
-    "descriptor": "jazz pianist"
+    "checkedAt": "2026-12-04T20:17:11.419Z"
   },
   "kinda kinks": {
-    "checkedAt": "2026-10-20T10:52:08.968Z"
+    "checkedAt": "2026-12-04T20:17:12.875Z"
   },
   "kamijo": {
-    "checkedAt": "2026-10-20T10:52:10.995Z",
-    "genres": [
-      "visual kei"
-    ],
-    "descriptor": "JP artist"
+    "checkedAt": "2026-12-04T20:17:14.347Z"
   },
   "ghostemane": {
     "checkedAt": "2026-10-21T11:02:37.419Z",
