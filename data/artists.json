@@ -458,7 +458,12 @@
     "descriptor": "DO artist"
   },
   "sara bareilles": {
-    "checkedAt": "2026-09-10T00:22:30.034Z"
+    "checkedAt": "2026-12-05T15:12:53.631Z",
+    "genres": [
+      "pop",
+      "classic pop and rock"
+    ],
+    "descriptor": "US artist"
   },
   "selena gomez": {
     "checkedAt": "2026-09-10T00:22:31.502Z"
@@ -8833,5 +8838,43 @@
   "classic stones live": {
     "checkedAt": "2026-12-03T14:22:44.807Z",
     "descriptor": "Rolling Stones tribute band with Keith Call & Bernie Bollendorf"
+  },
+  "azealia banks": {
+    "checkedAt": "2026-12-05T15:12:47.161Z",
+    "wiki": "https://en.wikipedia.org/wiki/Azealia_Banks",
+    "blurb": "Azealia Amanda Banks is an American rapper, singer, and songwriter.",
+    "descriptor": "American rapper (born 1991)"
+  },
+  "carlos abadie quintet": {
+    "checkedAt": "2026-12-05T15:12:47.535Z",
+    "wiki": "https://en.wikipedia.org/wiki/Festival_of_New_Trumpet_Music",
+    "blurb": "The Festival of New Trumpet Music is a nonprofit organization founded by jazz trumpeter Dave Douglas to encourage aspiring trumpeters."
+  },
+  "high mighty brass band": {
+    "checkedAt": "2026-12-05T15:12:50.429Z",
+    "wiki": "https://en.wikipedia.org/wiki/Dennis_Brockenborough",
+    "blurb": "Dennis Brockenborough is an American musician who played trombone in The Mighty Mighty Bosstones for ten years and was an important contributor to the band's brass instrument-driven skacore sound.",
+    "descriptor": "American musician"
+  },
+  "carissa s wierd": {
+    "checkedAt": "2026-12-05T15:12:51.107Z",
+    "wiki": "https://en.wikipedia.org/wiki/Carissa's_Wierd",
+    "blurb": "Carissa's Wierd is an American indie rock band formed in Tucson, Arizona, in 1995 by Mat Brooke and Jenn Champion, later moving to Seattle, Washington.",
+    "descriptor": "American indie rock band"
+  },
+  "damon locks": {
+    "checkedAt": "2026-12-05T15:12:51.378Z",
+    "wiki": "https://en.wikipedia.org/wiki/Damon_Locks",
+    "blurb": "Damon Locks is an American musician, visual artist, and educator, best known for being the lead vocalist of the post-hardcore band Trenchmouth, a member of Rob Mazurek's Exploding Star Orchestra, and founder/director/composer for Black Monu",
+    "descriptor": "American artist and musician"
+  },
+  "told slant": {
+    "checkedAt": "2026-12-05T15:12:51.651Z",
+    "wiki": "https://en.wikipedia.org/wiki/Told_Slant",
+    "blurb": "Told Slant is a low-fi indie band from Brooklyn, New York.",
+    "descriptor": "American indie folk band"
+  },
+  "william parker": {
+    "checkedAt": "2026-12-05T15:12:52.058Z"
   }
 }
