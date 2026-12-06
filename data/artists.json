@@ -105,11 +105,10 @@
     "descriptor": "US artist"
   },
   "lucky daye": {
-    "checkedAt": "2026-09-10T00:20:24.762Z",
-    "genres": [
-      "alternative r&b"
-    ],
-    "descriptor": "US artist"
+    "checkedAt": "2026-12-06T15:04:01.669Z",
+    "wiki": "https://en.wikipedia.org/wiki/Lucky_Daye",
+    "blurb": "David Debrandon Brown, professionally known as Lucky Daye, is an American singer-songwriter who works in the R&B genre.",
+    "descriptor": "American singer-songwriter (born 1985)"
   },
   "robyn": {
     "checkedAt": "2026-09-10T00:20:26.545Z",
@@ -789,12 +788,10 @@
     "descriptor": "American rock band"
   },
   "talib kweli": {
-    "checkedAt": "2026-09-10T00:24:40.275Z",
-    "genres": [
-      "hip hop",
-      "conscious hip hop"
-    ],
-    "descriptor": "US artist"
+    "checkedAt": "2026-12-06T15:04:01.243Z",
+    "wiki": "https://en.wikipedia.org/wiki/Talib_Kweli",
+    "blurb": "Talib Kweli Greene is an American rapper.",
+    "descriptor": "American rapper (born 1975)"
   },
   "twin shadow": {
     "checkedAt": "2026-09-10T00:24:41.763Z",
@@ -1701,12 +1698,10 @@
     "descriptor": "Haitian DJ and producer"
   },
   "mc lyte": {
-    "checkedAt": "2026-09-10T00:59:10.652Z",
-    "genres": [
-      "hip hop",
-      "east coast hip hop"
-    ],
-    "descriptor": "US artist"
+    "checkedAt": "2026-12-06T15:04:01.879Z",
+    "wiki": "https://en.wikipedia.org/wiki/MC_Lyte",
+    "blurb": "Lana Michele Moorer, better recognized by her stage name MC Lyte, is an American rapper, songwriter, actress, television announcer, and businesswoman.",
+    "descriptor": "American rapper (born 1970)"
   },
   "rebuke": {
     "checkedAt": "2026-09-10T00:59:12.277Z",
@@ -1836,8 +1831,10 @@
     "descriptor": "US hip-hop vocalist"
   },
   "chanel beads": {
-    "checkedAt": "2026-09-10T01:00:58.693Z",
-    "descriptor": "group"
+    "checkedAt": "2026-12-06T15:04:00.100Z",
+    "wiki": "https://en.wikipedia.org/wiki/Chanel_Beads",
+    "blurb": "Chanel Beads is an American New York City-based group fronted by musicians Shane Lavers, Maya McGrory, and Zachary Paul.",
+    "descriptor": "American music group"
   },
   "lauren sanderson": {
     "checkedAt": "2026-09-10T01:01:00.323Z",
@@ -5507,7 +5504,7 @@
     "descriptor": "American surf punk band, formed 1999"
   },
   "thrown": {
-    "checkedAt": "2026-10-03T15:37:24.239Z",
+    "checkedAt": "2026-12-06T15:04:00.313Z",
     "wiki": "https://en.wikipedia.org/wiki/Even_It_Up",
     "blurb": "\"Even It Up\" is a song recorded by the rock band Heart.",
     "descriptor": "1980 single by Heart"
@@ -6323,7 +6320,7 @@
     "descriptor": "American drummer"
   },
   "dashboard confessional": {
-    "checkedAt": "2026-10-17T10:01:50.637Z",
+    "checkedAt": "2026-12-06T15:04:01.453Z",
     "wiki": "https://en.wikipedia.org/wiki/Dashboard_Confessional",
     "blurb": "Dashboard Confessional is an American rock band from Boca Raton, Florida, formed in 1999 and led by singer Chris Carrabba.",
     "descriptor": "American rock band"
@@ -9384,5 +9381,529 @@
       "alternative rock"
     ],
     "descriptor": "group"
+  },
+  "john beltran": {
+    "checkedAt": "2026-12-06T15:01:25.658Z",
+    "wiki": "https://en.wikipedia.org/wiki/Lola_Beltr%C3%A1n",
+    "blurb": "María Lucila Beltrán Ruiz, known as Lola Beltrán, was a Mexican singer and actress, specialized in the musical genres of ranchera, huapango and Sinaloan wind band.",
+    "descriptor": "Mexican actress and singer (1932–1996)"
+  },
+  "andrea bejar": {
+    "checkedAt": "2026-12-06T15:01:26.545Z",
+    "wiki": "https://en.wikipedia.org/wiki/Sergio_Valadez_Estrada",
+    "blurb": "Sergio Valadez Estrada is a Mexican painter, sculptor and musician based in France.",
+    "descriptor": "Mexican artist"
+  },
+  "atlanta rhythm section": {
+    "checkedAt": "2026-12-06T15:01:29.638Z",
+    "wiki": "https://en.wikipedia.org/wiki/Atlanta_Rhythm_Section",
+    "blurb": "Atlanta Rhythm Section is an American Southern rock band formed in 1970 by Rodney Justo (singer), Barry Bailey (guitar), Paul Goddard (bass), Dean Daughtry (keyboards), Robert Nix (drums) and J.",
+    "descriptor": "American rock band"
+  },
+  "deathbyromy": {
+    "checkedAt": "2026-12-06T15:01:29.850Z"
+  },
+  "derek gripper": {
+    "checkedAt": "2026-12-06T15:01:31.885Z"
+  },
+  "london symphony orchestra": {
+    "checkedAt": "2026-12-06T15:01:33.298Z",
+    "genres": [
+      "classical",
+      "symphony orchestra"
+    ],
+    "descriptor": "GB"
+  },
+  "the high kings": {
+    "checkedAt": "2026-12-06T15:01:34.835Z"
+  },
+  "two lanes": {
+    "checkedAt": "2026-12-06T15:01:36.248Z",
+    "genres": [
+      "electronic",
+      "house"
+    ],
+    "descriptor": "group"
+  },
+  "eyal vilner big band": {
+    "checkedAt": "2026-12-06T15:01:37.683Z"
+  },
+  "himra": {
+    "checkedAt": "2026-12-06T15:01:39.095Z",
+    "descriptor": "artist"
+  },
+  "misha": {
+    "checkedAt": "2026-12-06T15:01:40.528Z"
+  },
+  "raleigh ritchie": {
+    "checkedAt": "2026-12-06T15:01:41.941Z"
+  },
+  "spencer myer": {
+    "checkedAt": "2026-12-06T15:01:43.351Z",
+    "descriptor": "pianist"
+  },
+  "ulrika spacek": {
+    "checkedAt": "2026-12-06T15:01:44.786Z"
+  },
+  "ashe": {
+    "checkedAt": "2026-12-06T15:01:46.198Z",
+    "genres": [
+      "pop",
+      "indie folk"
+    ],
+    "descriptor": "San Diego based chanteuse"
+  },
+  "bed": {
+    "checkedAt": "2026-12-06T15:01:47.639Z"
+  },
+  "flwr chyld": {
+    "checkedAt": "2026-12-06T15:01:49.051Z",
+    "genres": [
+      "contemporary r&b",
+      "r&b/soul"
+    ],
+    "descriptor": "artist"
+  },
+  "nick heyward": {
+    "checkedAt": "2026-12-06T15:01:50.503Z"
+  },
+  "oren ambarchi": {
+    "checkedAt": "2026-12-06T15:01:51.915Z"
+  },
+  "radio free alice": {
+    "checkedAt": "2026-12-06T15:01:53.326Z",
+    "descriptor": "group"
+  },
+  "superchunk": {
+    "checkedAt": "2026-12-06T15:01:54.763Z"
+  },
+  "games we play": {
+    "checkedAt": "2026-12-06T15:01:56.186Z",
+    "descriptor": "pop punk band"
+  },
+  "glyders": {
+    "checkedAt": "2026-12-06T15:01:57.646Z"
+  },
+  "gracie abrams": {
+    "checkedAt": "2026-12-06T15:01:59.060Z",
+    "genres": [
+      "pop",
+      "folk pop"
+    ],
+    "descriptor": "US artist"
+  },
+  "leif ove andsnes": {
+    "checkedAt": "2026-12-06T15:02:00.670Z",
+    "wiki": "https://en.wikipedia.org/wiki/Leif_Ove_Andsnes",
+    "blurb": "Leif Ove Andsnes is a Norwegian pianist and chamber musician.",
+    "descriptor": "Norwegian pianist (born 1970)"
+  },
+  "martin hayes quartet": {
+    "checkedAt": "2026-12-06T15:02:00.885Z",
+    "wiki": "https://en.wikipedia.org/wiki/Tubby_Hayes",
+    "blurb": "Edward Brian \"Tubby\" Hayes was a British jazz multi-instrumentalist, best known for his virtuosic musicianship on tenor saxophone and for performing in jazz groups with fellow sax player Ronnie Scott and trumpeter Jimmy Deuchar.",
+    "descriptor": "British jazz saxophonist (1935–1973)"
+  },
+  "tedeschi trucks band": {
+    "checkedAt": "2026-12-06T15:02:01.647Z",
+    "wiki": "https://en.wikipedia.org/wiki/Tedeschi_Trucks_Band",
+    "blurb": "The Tedeschi Trucks Band is an American musical group based in Jacksonville, Florida.",
+    "descriptor": "American musical group"
+  },
+  "uriah heep": {
+    "checkedAt": "2026-12-06T15:02:01.858Z",
+    "wiki": "https://en.wikipedia.org/wiki/Uriah_Heep_(band)",
+    "blurb": "Uriah Heep are an English rock band formed in London in 1969.",
+    "descriptor": "English rock band"
+  },
+  "amira elfeky": {
+    "checkedAt": "2026-12-06T15:02:02.145Z",
+    "wiki": "https://en.wikipedia.org/wiki/Amira_Elfeky",
+    "blurb": "Amira Lynne Elfeky is an American singer and songwriter.",
+    "descriptor": "American singer-songwriter"
+  },
+  "land of talk": {
+    "checkedAt": "2026-12-06T15:02:02.358Z"
+  },
+  "valley": {
+    "checkedAt": "2026-12-06T15:02:03.770Z"
+  },
+  "way dynamic": {
+    "checkedAt": "2026-12-06T15:02:05.182Z",
+    "genres": [
+      "indie rock"
+    ],
+    "descriptor": "AU group"
+  },
+  "anna shoemaker": {
+    "checkedAt": "2026-12-06T15:02:06.621Z"
+  },
+  "beherit": {
+    "checkedAt": "2026-12-06T15:02:08.034Z"
+  },
+  "gang of youths": {
+    "checkedAt": "2026-12-06T15:02:09.446Z",
+    "genres": [
+      "indie rock",
+      "chamber pop"
+    ],
+    "descriptor": "group"
+  },
+  "jake xerxes fussell": {
+    "checkedAt": "2026-12-06T15:02:10.914Z"
+  },
+  "jose davila": {
+    "checkedAt": "2026-12-06T15:02:12.331Z"
+  },
+  "matt nathanson": {
+    "checkedAt": "2026-12-06T15:02:13.744Z"
+  },
+  "narrow head": {
+    "checkedAt": "2026-12-06T15:02:15.154Z",
+    "genres": [
+      "alternative rock",
+      "shoegaze"
+    ],
+    "descriptor": "group"
+  },
+  "roar": {
+    "checkedAt": "2026-12-06T15:02:16.590Z"
+  },
+  "the sophs": {
+    "checkedAt": "2026-12-06T15:02:18.001Z"
+  },
+  "midrift": {
+    "checkedAt": "2026-12-06T15:02:19.430Z",
+    "genres": [
+      "shoegaze",
+      "slacker rock"
+    ],
+    "descriptor": "American shoegaze band"
+  },
+  "robyn hitchcock": {
+    "checkedAt": "2026-12-06T15:02:20.870Z"
+  },
+  "sona jobarteh": {
+    "checkedAt": "2026-12-06T15:02:22.281Z"
+  },
+  "tommy lefroy": {
+    "checkedAt": "2026-12-06T15:02:23.694Z"
+  },
+  "westlife": {
+    "checkedAt": "2026-12-06T15:02:25.105Z",
+    "wiki": "https://en.wikipedia.org/wiki/Westlife",
+    "blurb": "Westlife are an Irish pop group formed in Sligo in 1998.",
+    "descriptor": "Irish boy band"
+  },
+  "augustana": {
+    "checkedAt": "2026-12-06T15:02:25.309Z",
+    "genres": [
+      "rock",
+      "indie rock"
+    ],
+    "descriptor": "US group"
+  },
+  "bicep": {
+    "checkedAt": "2026-12-06T15:02:26.747Z"
+  },
+  "dayseeker": {
+    "checkedAt": "2026-12-06T15:02:28.155Z",
+    "wiki": "https://en.wikipedia.org/wiki/Dayseeker",
+    "blurb": "Dayseeker is an American post-hardcore band formed in Orange County, California, in 2012.",
+    "descriptor": "American post-hardcore band"
+  },
+  "jack kays": {
+    "checkedAt": "2026-12-06T15:02:28.360Z"
+  },
+  "marcy playground": {
+    "checkedAt": "2026-12-06T15:02:29.771Z"
+  },
+  "paco versailles": {
+    "checkedAt": "2026-12-06T15:02:31.183Z",
+    "descriptor": "US group"
+  },
+  "adrian vandenberg": {
+    "checkedAt": "2026-12-06T15:02:32.619Z"
+  },
+  "anna webber": {
+    "checkedAt": "2026-12-06T15:02:34.029Z"
+  },
+  "cheyenne jackson": {
+    "checkedAt": "2026-12-06T15:02:35.442Z",
+    "descriptor": "US artist"
+  },
+  "extermination dismemberment": {
+    "checkedAt": "2026-12-06T15:02:36.937Z"
+  },
+  "gianandrea noseda": {
+    "checkedAt": "2026-12-06T15:02:38.349Z"
+  },
+  "nathan carter": {
+    "checkedAt": "2026-12-06T15:02:39.762Z"
+  },
+  "raye zaragoza": {
+    "checkedAt": "2026-12-06T15:02:41.174Z",
+    "genres": [
+      "pop",
+      "folk"
+    ],
+    "descriptor": "US artist"
+  },
+  "blondshell": {
+    "checkedAt": "2026-12-06T15:02:42.611Z"
+  },
+  "lisa hilton": {
+    "checkedAt": "2026-12-06T15:02:44.027Z"
+  },
+  "ronnie wood": {
+    "checkedAt": "2026-12-06T15:02:45.439Z",
+    "genres": [
+      "rock",
+      "blues"
+    ],
+    "descriptor": "UK guitarist, member of The Rolling Stones, also goes by Ron Wood"
+  },
+  "alex sampson": {
+    "checkedAt": "2026-12-06T15:02:46.915Z"
+  },
+  "chapterhouse": {
+    "checkedAt": "2026-12-06T15:02:48.325Z",
+    "genres": [
+      "english",
+      "british"
+    ],
+    "descriptor": "group"
+  },
+  "elias": {
+    "checkedAt": "2026-12-06T15:02:49.777Z",
+    "genres": [
+      "jazz",
+      "bossa nova"
+    ],
+    "descriptor": "BR artist"
+  },
+  "monty alexander": {
+    "checkedAt": "2026-12-06T15:02:51.213Z",
+    "genres": [
+      "jazz",
+      "reggae"
+    ],
+    "descriptor": "JM artist"
+  },
+  "big big train": {
+    "checkedAt": "2026-12-06T15:02:52.643Z"
+  },
+  "brooke alexx": {
+    "checkedAt": "2026-12-06T15:02:54.059Z"
+  },
+  "danielle ponder": {
+    "checkedAt": "2026-12-06T15:02:55.471Z",
+    "genres": [
+      "r&b"
+    ],
+    "descriptor": "artist"
+  },
+  "jay wheeler": {
+    "checkedAt": "2026-12-06T15:02:56.914Z"
+  },
+  "klezmatics": {
+    "checkedAt": "2026-12-06T15:02:58.383Z",
+    "genres": [
+      "klezmer",
+      "folk"
+    ],
+    "descriptor": "group"
+  },
+  "this is the kit": {
+    "checkedAt": "2026-12-06T15:02:59.865Z"
+  },
+  "tomora": {
+    "checkedAt": "2026-12-06T15:03:01.276Z",
+    "wiki": "https://en.wikipedia.org/wiki/Tomora_(duo)",
+    "blurb": "Tomora is an electronic music supergroup duo formed in 2025 by Tom Rowlands of the electronic group the Chemical Brothers and singer-songwriter Aurora.",
+    "descriptor": "Electronic music supergroup"
+  },
+  "yasuaki shimizu": {
+    "checkedAt": "2026-12-06T15:03:01.573Z",
+    "wiki": "https://en.wikipedia.org/wiki/Yasuaki_Shimizu",
+    "blurb": "Yasuaki Shimizu  is a Japanese composer, saxophonist and producer.",
+    "descriptor": "Musical artist"
+  },
+  "baby bugs": {
+    "checkedAt": "2026-12-06T15:03:03.362Z"
+  },
+  "beast in black": {
+    "checkedAt": "2026-12-06T15:03:07.607Z",
+    "genres": [
+      "power metal",
+      "heavy metal"
+    ],
+    "descriptor": "Finnish heavy metal group"
+  },
+  "fonseca": {
+    "checkedAt": "2026-12-06T15:03:09.128Z",
+    "genres": [
+      "vallenato",
+      "latin"
+    ],
+    "descriptor": "Juan Fernando Fonseca, Colombian singer-songwriter"
+  },
+  "jersey": {
+    "checkedAt": "2026-12-06T15:03:10.573Z"
+  },
+  "ryley walker": {
+    "checkedAt": "2026-12-06T15:03:11.980Z"
+  },
+  "sml": {
+    "checkedAt": "2026-12-06T15:03:13.391Z",
+    "genres": [
+      "free improvisation",
+      "jazz"
+    ],
+    "descriptor": "LA indie jazz supergroup"
+  },
+  "the felice brothers": {
+    "checkedAt": "2026-12-06T15:03:14.837Z"
+  },
+  "brakence": {
+    "checkedAt": "2026-12-06T15:03:16.248Z",
+    "genres": [
+      "hyperpop",
+      "rap"
+    ],
+    "descriptor": "artist"
+  },
+  "destroy boys": {
+    "checkedAt": "2026-12-06T15:03:17.943Z"
+  },
+  "haken": {
+    "checkedAt": "2026-12-06T15:03:19.356Z",
+    "genres": [
+      "progressive metal",
+      "progressive rock"
+    ],
+    "descriptor": "GB group"
+  },
+  "jhen aiko": {
+    "checkedAt": "2026-12-06T15:03:20.837Z"
+  },
+  "mandy indiana": {
+    "checkedAt": "2026-12-06T15:03:22.249Z"
+  },
+  "nto": {
+    "checkedAt": "2026-12-06T15:03:23.665Z",
+    "genres": [
+      "electronic",
+      "producer"
+    ],
+    "descriptor": "French producer"
+  },
+  "the outlaws": {
+    "checkedAt": "2026-12-06T15:03:25.148Z",
+    "genres": [
+      "instrumental rock",
+      "pop"
+    ],
+    "descriptor": "60s English instrumental band"
+  },
+  "camel power club": {
+    "checkedAt": "2026-12-06T15:03:26.589Z"
+  },
+  "christian kuria": {
+    "checkedAt": "2026-12-06T15:03:28.000Z"
+  },
+  "cornelius": {
+    "checkedAt": "2026-12-06T15:03:29.412Z",
+    "genres": [
+      "shibuya-kei",
+      "indietronica"
+    ],
+    "descriptor": "Japanese musician/producer Keigo Oyamada"
+  },
+  "lambrini girls": {
+    "checkedAt": "2026-12-06T15:03:30.846Z"
+  },
+  "metal church": {
+    "checkedAt": "2026-12-06T15:03:32.270Z"
+  },
+  "this is lorelei": {
+    "checkedAt": "2026-12-06T15:03:33.680Z",
+    "descriptor": "artist"
+  },
+  "yuridia": {
+    "checkedAt": "2026-12-06T15:03:35.366Z",
+    "genres": [
+      "banda sinaloense",
+      "regional mexicano"
+    ],
+    "descriptor": "Yuridia Flores"
+  },
+  "ayra starr": {
+    "checkedAt": "2026-12-06T15:03:36.799Z"
+  },
+  "cel genesis": {
+    "checkedAt": "2026-12-06T15:03:38.212Z"
+  },
+  "harry allen": {
+    "checkedAt": "2026-12-06T15:03:39.622Z",
+    "genres": [
+      "jazz"
+    ],
+    "descriptor": "saxophone"
+  },
+  "szn4": {
+    "checkedAt": "2026-12-06T15:03:41.065Z"
+  },
+  "nails": {
+    "checkedAt": "2026-12-06T15:03:42.481Z"
+  },
+  "arthur hill": {
+    "checkedAt": "2026-12-06T15:03:43.894Z",
+    "descriptor": "GB artist"
+  },
+  "earl howard": {
+    "checkedAt": "2026-12-06T15:03:45.381Z",
+    "genres": [
+      "free improvisation"
+    ],
+    "descriptor": "US artist"
+  },
+  "jason carter": {
+    "checkedAt": "2026-12-06T15:03:46.817Z"
+  },
+  "kid francescoli": {
+    "checkedAt": "2026-12-06T15:03:48.229Z"
+  },
+  "saint levant": {
+    "checkedAt": "2026-12-06T15:03:49.699Z",
+    "genres": [
+      "hip hop",
+      "r&b"
+    ],
+    "descriptor": "Palestinian/French/Algerian/Serbian musician"
+  },
+  "todd rundgren": {
+    "checkedAt": "2026-12-06T15:03:51.234Z",
+    "genres": [
+      "experimental rock",
+      "art pop"
+    ],
+    "descriptor": "US artist"
+  },
+  "yellowjackets": {
+    "checkedAt": "2026-12-06T15:03:52.685Z"
+  },
+  "calema": {
+    "checkedAt": "2026-12-06T15:03:54.098Z"
+  },
+  "robert jon and the wreck": {
+    "checkedAt": "2026-12-06T15:03:55.511Z",
+    "descriptor": "US group"
+  },
+  "sleaford mods": {
+    "checkedAt": "2026-12-06T15:03:56.948Z"
+  },
+  "vlad holiday": {
+    "checkedAt": "2026-12-06T15:03:58.403Z"
   }
 }
