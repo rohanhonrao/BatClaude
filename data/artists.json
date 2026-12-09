@@ -117,10 +117,12 @@
     "descriptor": "Swedish singer (born 1979)"
   },
   "st vincent": {
-    "checkedAt": "2026-10-25T02:36:09.548Z",
-    "wiki": "https://en.wikipedia.org/wiki/St._Vincent_(musician)",
-    "blurb": "Anne Erin Clark, known professionally as St.",
-    "descriptor": "American musician (born 1982)"
+    "checkedAt": "2026-12-09T03:15:16.419Z",
+    "genres": [
+      "electronic",
+      "indie rock"
+    ],
+    "descriptor": "US guitarist, singer and songwriter Annie Clark"
   },
   "worldsucks": {
     "checkedAt": "2026-09-10T00:20:28.262Z"
@@ -865,11 +867,10 @@
     "checkedAt": "2026-10-25T02:37:11.576Z"
   },
   "tinlicker": {
-    "checkedAt": "2026-10-25T02:43:48.284Z",
-    "genres": [
-      "dance"
-    ],
-    "descriptor": "melodic techno & house group"
+    "checkedAt": "2026-12-09T03:14:59.145Z",
+    "wiki": "https://en.wikipedia.org/wiki/Tinlicker",
+    "blurb": "Tinlicker is a Dutch electronic music group from Utrecht comprising Micha Heyboer, Jordi van Achthoven & Hero Baldwin.",
+    "descriptor": "Dutch electronic music duo"
   },
   "carly rae jepsen": {
     "checkedAt": "2026-09-10T00:26:04.746Z",
@@ -1308,7 +1309,7 @@
     "descriptor": "AU artist"
   },
   "ninajirachi": {
-    "checkedAt": "2026-10-25T02:43:55.388Z",
+    "checkedAt": "2026-12-09T03:15:03.213Z",
     "wiki": "https://en.wikipedia.org/wiki/Ninajirachi",
     "blurb": "Nina Jo Wilson, better known by her stage name, Ninajirachi, is an Australian electronic music producer and DJ from Central Coast, New South Wales.",
     "descriptor": "Australian music producer and DJ (born 1999)"
@@ -1421,19 +1422,13 @@
     "descriptor": "American blues musician, singer, and songwriter"
   },
   "vacations": {
-    "checkedAt": "2026-10-25T02:40:50.142Z",
-    "genres": [
-      "indie rock",
-      "surf rock"
-    ],
-    "descriptor": "Australian indie surf rock band"
+    "checkedAt": "2026-12-09T03:15:22.246Z"
   },
   "vince giordano the nighthawks": {
-    "checkedAt": "2026-10-25T02:35:35.486Z",
-    "genres": [
-      "jazz"
-    ],
-    "descriptor": "US group"
+    "checkedAt": "2026-12-09T03:14:58.153Z",
+    "wiki": "https://en.wikipedia.org/wiki/Vince_Giordano",
+    "blurb": "Vince Giordano is an American jazz musician, music historian, and leader of the New York City–based Nighthawks Orchestra.",
+    "descriptor": "American musician and bandleader (born 1952)"
   },
   "angelo de augustine": {
     "checkedAt": "2026-09-10T00:47:13.600Z",
@@ -1547,12 +1542,12 @@
     ]
   },
   "caroline rose": {
-    "checkedAt": "2026-10-25T02:35:05.848Z",
+    "checkedAt": "2026-12-09T03:15:26.515Z",
     "genres": [
       "pop",
       "indie pop"
     ],
-    "descriptor": "US artist"
+    "descriptor": "US singer-songwriter"
   },
   "elder island": {
     "checkedAt": "2026-09-10T00:48:15.438Z",
@@ -2219,12 +2214,10 @@
     "descriptor": "Mexican guitar duo"
   },
   "tab benoit": {
-    "checkedAt": "2026-10-25T02:43:53.947Z",
-    "genres": [
-      "blues",
-      "soul blues"
-    ],
-    "descriptor": "US artist"
+    "checkedAt": "2026-12-09T03:15:02.332Z",
+    "wiki": "https://en.wikipedia.org/wiki/Tab_Benoit",
+    "blurb": "Tab Benoit is an American blues guitarist, musician, and singer.",
+    "descriptor": "American guitarist and singer (born 1967)"
   },
   "the snuts": {
     "checkedAt": "2026-09-10T01:05:51.363Z",
@@ -2354,7 +2347,7 @@
     "descriptor": "Canadian musician (born 1990)"
   },
   "steve aoki": {
-    "checkedAt": "2026-10-25T02:34:54.857Z",
+    "checkedAt": "2026-12-09T03:15:02.985Z",
     "wiki": "https://en.wikipedia.org/wiki/Steve_Aoki",
     "blurb": "Steven Hiroyuki Aoki is an American DJ and record producer.",
     "descriptor": "American DJ and music producer (born 1977)"
@@ -2374,10 +2367,10 @@
     "descriptor": "English singer"
   },
   "helado negro": {
-    "checkedAt": "2026-10-25T02:34:57.223Z",
+    "checkedAt": "2026-12-09T03:15:12.045Z",
     "genres": [
-      "indie rock",
-      "indietronica"
+      "post-rock",
+      "indie rock"
     ],
     "descriptor": "American musician"
   },
@@ -2420,7 +2413,7 @@
     "descriptor": "American rock band"
   },
   "ensemble connect": {
-    "checkedAt": "2026-10-25T02:35:07.294Z"
+    "checkedAt": "2026-12-09T03:15:19.307Z"
   },
   "fuller": {
     "checkedAt": "2026-10-25T02:35:19.038Z",
@@ -2431,7 +2424,7 @@
     "descriptor": "US artist"
   },
   "isabel van gelder": {
-    "checkedAt": "2026-10-25T02:35:20.486Z",
+    "checkedAt": "2026-12-09T03:15:06.339Z",
     "genres": [
       "singer-songwriter"
     ],
@@ -2543,12 +2536,10 @@
     "descriptor": "US artist"
   },
   "a boogie wit da hoodie": {
-    "checkedAt": "2026-10-25T02:36:31.891Z",
-    "genres": [
-      "hip hop",
-      "rap"
-    ],
-    "descriptor": "US artist"
+    "checkedAt": "2026-12-09T03:14:59.743Z",
+    "wiki": "https://en.wikipedia.org/wiki/A_Boogie_wit_da_Hoodie",
+    "blurb": "Artist Julius Dubose, known professionally as A Boogie Wit da Hoodie or simply A Boogie, is an American rapper.",
+    "descriptor": "American rapper (born 1995)"
   },
   "a g cook": {
     "checkedAt": "2026-10-25T02:36:33.330Z",
@@ -2567,7 +2558,7 @@
     "descriptor": "DE | electronic pop"
   },
   "justin moore": {
-    "checkedAt": "2026-10-25T02:36:47.453Z",
+    "checkedAt": "2026-12-09T03:15:23.660Z",
     "genres": [
       "country",
       "contemporary country"
@@ -2754,11 +2745,10 @@
     "checkedAt": "2026-10-25T02:37:29.345Z"
   },
   "agriculture": {
-    "checkedAt": "2026-10-25T02:37:32.189Z",
-    "genres": [
-      "blackgaze"
-    ],
-    "descriptor": "Los Angeles post-black metal/blackgaze band"
+    "checkedAt": "2026-12-09T03:14:59.353Z",
+    "wiki": "https://en.wikipedia.org/wiki/Robert_Grey_(musician)",
+    "blurb": "Robert Grey is an English musician best known as the drummer for Wire.",
+    "descriptor": "British drummer"
   },
   "beauty school dropout": {
     "checkedAt": "2026-10-25T02:37:33.624Z"
@@ -2784,7 +2774,7 @@
     "descriptor": "Japanese band"
   },
   "strongboi": {
-    "checkedAt": "2026-10-25T02:37:39.423Z",
+    "checkedAt": "2026-12-09T03:15:17.865Z",
     "genres": [
       "chillwave",
       "bedroom pop"
@@ -2841,7 +2831,7 @@
     "descriptor": "group"
   },
   "mya": {
-    "checkedAt": "2026-10-25T02:37:57.724Z",
+    "checkedAt": "2026-12-09T03:15:20.721Z",
     "genres": [
       "soul"
     ],
@@ -2890,10 +2880,7 @@
     "descriptor": "American pop-punk band"
   },
   "flower face": {
-    "checkedAt": "2026-10-25T02:38:09.713Z",
-    "wiki": "https://en.wikipedia.org/wiki/Flower_Face",
-    "blurb": "Ruby McKinnon, known professionally as Flower Face, is a Canadian goth-folk and dreampop musician based in Montreal.",
-    "descriptor": "Canadian folk musician"
+    "checkedAt": "2026-12-09T03:15:25.099Z"
   },
   "honey revenge": {
     "checkedAt": "2026-10-25T02:38:09.932Z",
@@ -2904,7 +2891,7 @@
     "descriptor": "2020s California pop-rock duo"
   },
   "michelle branch": {
-    "checkedAt": "2026-10-25T02:38:11.374Z",
+    "checkedAt": "2026-12-09T03:15:29.394Z",
     "genres": [
       "alternative rock",
       "pop rock"
@@ -2928,8 +2915,7 @@
     "descriptor": "PR artist"
   },
   "": {
-    "checkedAt": "2026-10-25T02:38:15.686Z",
-    "descriptor": "Philadelphia/Baltimore folk/pop duo"
+    "checkedAt": "2026-12-09T03:15:10.627Z"
   },
   "bonnie prince billy": {
     "checkedAt": "2026-10-25T02:38:18.879Z",
@@ -2987,12 +2973,10 @@
     "descriptor": "Trio of Irish contemporary folk musicians"
   },
   "danny l harle": {
-    "checkedAt": "2026-10-25T02:38:50.140Z",
-    "genres": [
-      "electropop",
-      "pc music"
-    ],
-    "descriptor": "artist"
+    "checkedAt": "2026-12-09T03:15:02.550Z",
+    "wiki": "https://en.wikipedia.org/wiki/Danny_L_Harle",
+    "blurb": "Daniel Jack Eisner Harle, better known under the stage name Danny L Harle, is a British music producer and composer.",
+    "descriptor": "British music producer and composer"
   },
   "desire": {
     "checkedAt": "2026-10-25T02:38:51.712Z",
@@ -3049,10 +3033,12 @@
     "descriptor": "Musical artist"
   },
   "almost monday": {
-    "checkedAt": "2026-10-25T02:39:08.115Z",
-    "wiki": "https://en.wikipedia.org/wiki/Almost_Monday",
-    "blurb": "Almost Monday is an American indie pop band based in San Diego, California.",
-    "descriptor": "American indie pop band"
+    "checkedAt": "2026-12-09T03:15:27.955Z",
+    "genres": [
+      "alternative",
+      "alternative punk"
+    ],
+    "descriptor": "American indie pop trio"
   },
   "arde bogot": {
     "checkedAt": "2026-10-25T02:39:08.336Z",
@@ -3127,8 +3113,10 @@
     "descriptor": "Canadian record producer, guitarist, vocalist, and songwriter"
   },
   "jeff harnar": {
-    "checkedAt": "2026-10-25T02:39:21.934Z",
-    "descriptor": "artist"
+    "checkedAt": "2026-12-09T03:15:00.598Z",
+    "wiki": "https://en.wikipedia.org/wiki/Jeff_Harnar",
+    "blurb": "Jeff Harnar is an American cabaret singer, director, and recording artist.",
+    "descriptor": "American cabaret singer (born 1959)"
   },
   "klein": {
     "checkedAt": "2026-10-25T02:39:24.905Z",
@@ -3244,7 +3232,7 @@
     "descriptor": "AU artist"
   },
   "jalen ngonda": {
-    "checkedAt": "2026-10-25T02:40:03.972Z",
+    "checkedAt": "2026-12-09T03:14:57.936Z",
     "wiki": "https://en.wikipedia.org/wiki/Jalen_Ngonda",
     "blurb": "Jalen N'Gonda is an American musician based in England.",
     "descriptor": "American soul musician"
@@ -3299,7 +3287,7 @@
     "descriptor": "AU group"
   },
   "die spitz": {
-    "checkedAt": "2026-10-25T02:40:20.013Z",
+    "checkedAt": "2026-12-09T03:15:13.565Z",
     "genres": [
       "punk",
       "punk rock"
@@ -3471,12 +3459,10 @@
     "descriptor": "American stoner/doom metal band"
   },
   "stella lefty": {
-    "checkedAt": "2026-10-25T02:41:09.823Z",
-    "genres": [
-      "indie pop",
-      "indie folk"
-    ],
-    "descriptor": "US artist"
+    "checkedAt": "2026-12-09T03:15:03.421Z",
+    "wiki": "https://en.wikipedia.org/wiki/Stella_Lefty",
+    "blurb": "Stella Lefkofsky, better known by her stage name Stella Lefty, is an American singer-songwriter.",
+    "descriptor": "American singer-songwriter (born 2002)"
   },
   "wason brazob n": {
     "checkedAt": "2026-10-25T02:41:15.701Z",
@@ -3554,12 +3540,7 @@
     "descriptor": "Portland, OR Americana/folk-rock"
   },
   "greensky bluegrass": {
-    "checkedAt": "2026-10-25T02:41:40.423Z",
-    "genres": [
-      "progressive bluegrass",
-      "bluegrass"
-    ],
-    "descriptor": "US group"
+    "checkedAt": "2026-12-09T03:15:15.004Z"
   },
   "liana flores": {
     "checkedAt": "2026-10-25T02:41:43.713Z",
@@ -3634,11 +3615,10 @@
     "descriptor": "AU artist"
   },
   "low cut connie": {
-    "checkedAt": "2026-10-25T02:42:20.435Z",
-    "genres": [
-      "rock and roll"
-    ],
-    "descriptor": "US group"
+    "checkedAt": "2026-12-09T03:15:02.771Z",
+    "wiki": "https://en.wikipedia.org/wiki/Low_Cut_Connie",
+    "blurb": "Low Cut Connie is an American rock and roll band based in Philadelphia, Pennsylvania.",
+    "descriptor": "American rock and roll band"
   },
   "sassy 009": {
     "checkedAt": "2026-10-25T02:42:22.201Z",
@@ -3831,7 +3811,10 @@
     "descriptor": "US artist"
   },
   "rev vince anderson": {
-    "checkedAt": "2026-10-25T02:43:28.816Z"
+    "checkedAt": "2026-12-09T03:15:00.814Z",
+    "wiki": "https://en.wikipedia.org/wiki/Reverend_Vince_Anderson",
+    "blurb": "Reverend Vince Anderson is an American, New York City based musician.",
+    "descriptor": "American musician"
   },
   "rozzi": {
     "checkedAt": "2026-10-25T02:43:30.251Z",
@@ -6622,22 +6605,18 @@
     "checkedAt": "2026-12-07T18:06:43.526Z"
   },
   "3l3d3p": {
-    "checkedAt": "2026-10-24T20:12:21.985Z",
-    "wiki": "https://en.wikipedia.org/wiki/Eyeball_Records",
-    "blurb": "Eyeball Records is an independent record label originally established in NYC out of Apartment 4C on 14th St at Avenue A by Alex Saavedra and Vincent Li.",
-    "descriptor": "1995–2012 American independent record label"
+    "checkedAt": "2026-12-09T03:15:03.631Z"
   },
   "mollie elizabeth": {
-    "checkedAt": "2026-10-24T20:12:23.352Z",
-    "wiki": "https://en.wikipedia.org/wiki/Mollie_Elizabeth",
-    "blurb": "Mollie Elizabeth, known on social media as doeyedfairie, is an American singer.",
-    "descriptor": "American singer (born 2003)"
+    "checkedAt": "2026-12-09T03:15:07.776Z",
+    "genres": [
+      "pop",
+      "singer-songwriter"
+    ],
+    "descriptor": "artist"
   },
   "dylan leblanc": {
-    "checkedAt": "2026-10-24T20:12:23.581Z",
-    "wiki": "https://en.wikipedia.org/wiki/Dylan_LeBlanc",
-    "blurb": "Dylan LeBlanc is an American singer-songwriter and guitarist.",
-    "descriptor": "American singer-songwriter (born 1990)"
+    "checkedAt": "2026-12-09T03:15:09.212Z"
   },
   "saya gray": {
     "checkedAt": "2026-10-25T10:32:32.722Z",
@@ -9905,5 +9884,9 @@
   },
   "vlad holiday": {
     "checkedAt": "2026-12-06T15:03:58.403Z"
+  },
+  "iceblynk": {
+    "checkedAt": "2026-12-09T03:14:55.365Z",
+    "descriptor": "group"
   }
 }
