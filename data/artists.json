@@ -4664,25 +4664,25 @@
     "descriptor": "American rock band"
   },
   "yazmin lacey": {
-    "checkedAt": "2026-10-26T02:34:52.886Z",
+    "checkedAt": "2026-12-10T12:20:19.309Z",
     "wiki": "https://en.wikipedia.org/wiki/Voice_Notes_(album)",
     "blurb": "Voice Notes is the debut studio album by English singer-songwriter Yazmin Lacey.",
     "descriptor": "2023 studio album by Yazmin Lacey"
   },
   "judy collins": {
-    "checkedAt": "2026-10-26T02:35:01.804Z",
+    "checkedAt": "2026-12-10T12:20:19.538Z",
     "wiki": "https://en.wikipedia.org/wiki/Judy_Collins",
     "blurb": "Judith Marjorie Collins is an American singer-songwriter and musician with a career spanning nearly seven decades.",
     "descriptor": "American singer-songwriter and musician (born 1939)"
   },
   "chris tomlin": {
-    "checkedAt": "2026-10-26T02:35:02.085Z",
+    "checkedAt": "2026-12-10T12:20:18.236Z",
     "wiki": "https://en.wikipedia.org/wiki/Chris_Tomlin",
     "blurb": "Christopher Dwayne Tomlin is an American contemporary Christian music singer, songwriter, and worship leader from Grand Saline, Texas.",
     "descriptor": "American Christian musician"
   },
   "kidz bop kids": {
-    "checkedAt": "2026-10-26T02:35:02.647Z",
+    "checkedAt": "2026-12-10T12:20:19.080Z",
     "wiki": "https://en.wikipedia.org/wiki/Kidz_Bop",
     "blurb": "Kidz Bop is an American children's music group that produces family-friendly covers of pop songs and related media.",
     "descriptor": "American children's music group"
@@ -4741,9 +4741,9 @@
     "descriptor": "Musical artist"
   },
   "tamar braxton": {
-    "checkedAt": "2026-10-26T02:35:02.363Z",
+    "checkedAt": "2026-12-10T12:20:18.464Z",
     "wiki": "https://en.wikipedia.org/wiki/Tamar_Braxton",
-    "blurb": "Tamar Estine Braxton is an American singer, songwriter, actress and television personality.",
+    "blurb": "Tamar Estine Braxton is an American singer, songwriter, actress, and television personality.",
     "descriptor": "American singer (born 1977)"
   },
   "lang lang": {
@@ -9867,5 +9867,11 @@
   "iceblynk": {
     "checkedAt": "2026-12-09T03:14:55.365Z",
     "descriptor": "group"
+  },
+  "cassandra jenkins": {
+    "checkedAt": "2026-12-10T12:20:17.937Z",
+    "wiki": "https://en.wikipedia.org/wiki/Cassandra_Jenkins",
+    "blurb": "Cassandra Jenkins is an American singer-songwriter from New York City.",
+    "descriptor": "American singer and musician"
   }
 }
