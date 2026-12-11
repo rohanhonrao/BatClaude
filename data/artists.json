@@ -4798,18 +4798,16 @@
     "descriptor": "Musical solo-project by Owen Ashworth"
   },
   "lucy fitz gibbon": {
-    "checkedAt": "2026-10-27T03:10:39.337Z",
+    "checkedAt": "2026-12-11T08:55:59.522Z",
     "wiki": "https://en.wikipedia.org/wiki/Sheila_Silver",
     "blurb": "Sheila Jane Silver is an American composer.",
     "descriptor": "American composer (born 1946)"
   },
   "nora en pure": {
-    "checkedAt": "2026-10-27T03:10:39.886Z",
-    "genres": [
-      "deep house",
-      "progressive house"
-    ],
-    "descriptor": "South African‐Swiss DJ/house producer Daniela Di Lillo"
+    "checkedAt": "2026-12-11T08:56:00.268Z",
+    "wiki": "https://en.wikipedia.org/wiki/Nora_En_Pure",
+    "blurb": "Daniela Di Lillo, better known by her stage name Nora En Pure, is a Swiss-South African DJ and deep house producer.",
+    "descriptor": "Swiss-South African DJ and music producer"
   },
   "los marcianos": {
     "checkedAt": "2026-09-12T14:51:31.177Z",
@@ -6637,13 +6635,13 @@
     "checkedAt": "2026-12-09T19:55:48.986Z"
   },
   "mike clark": {
-    "checkedAt": "2026-10-26T18:08:54.554Z",
-    "wiki": "https://en.wikipedia.org/wiki/Mike_Smith_(Dave_Clark_Five)",
-    "blurb": "Michael George Smith was an English singer, songwriter and music producer.",
-    "descriptor": "English singer (1943–2008)"
+    "checkedAt": "2026-12-11T08:56:00.828Z",
+    "wiki": "https://en.wikipedia.org/wiki/The_Dave_Clark_Five",
+    "blurb": "The Dave Clark Five, also known as the DC5, were an English rock and roll band formed in 1958 in Tottenham, London.",
+    "descriptor": "English rock band"
   },
   "tobias meinhart quartet": {
-    "checkedAt": "2026-10-26T18:08:56.209Z",
+    "checkedAt": "2026-12-11T08:56:01.230Z",
     "wiki": "https://en.wikipedia.org/wiki/Tobias_Meinhart",
     "blurb": "Tobias Meinhart is a German modern jazz soprano and tenor saxophonist and composer.",
     "descriptor": "German Jazz saxophonist (1983)"
