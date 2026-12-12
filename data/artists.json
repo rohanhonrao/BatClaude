@@ -864,7 +864,10 @@
     "checkedAt": "2026-09-10T00:25:22.789Z"
   },
   "patti smith": {
-    "checkedAt": "2026-10-25T02:37:11.576Z"
+    "checkedAt": "2026-12-12T21:29:19.733Z",
+    "wiki": "https://en.wikipedia.org/wiki/Patti_Smith",
+    "blurb": "Patricia Lee Smith is an American singer, songwriter, poet, and author.",
+    "descriptor": "American singer and songwriter (born 1946)"
   },
   "tinlicker": {
     "checkedAt": "2026-12-09T03:14:59.145Z",
@@ -6659,7 +6662,7 @@
     "descriptor": "Canadian musician"
   },
   "elvis martinez": {
-    "checkedAt": "2026-10-28T17:51:03.723Z",
+    "checkedAt": "2026-12-12T21:29:20.016Z",
     "wiki": "https://en.wikipedia.org/wiki/Lenny_Santos",
     "blurb": "Lenny Santos a.k.a.",
     "descriptor": "American musician"
@@ -9871,5 +9874,17 @@
     "wiki": "https://en.wikipedia.org/wiki/Cassandra_Jenkins",
     "blurb": "Cassandra Jenkins is an American singer-songwriter from New York City.",
     "descriptor": "American singer and musician"
+  },
+  "rocko": {
+    "checkedAt": "2026-12-12T21:29:18.028Z",
+    "wiki": "https://en.wikipedia.org/wiki/Futurians_(band)",
+    "blurb": "Futurians are a New Zealand sci-fi punk band formed in Dunedin in 2001.",
+    "descriptor": "New Zealand sci-fi punk band"
+  },
+  "model actriz": {
+    "checkedAt": "2026-12-12T21:29:19.456Z",
+    "wiki": "https://en.wikipedia.org/wiki/Model%2FActriz",
+    "blurb": "Model/Actriz is an American rock band, formed in 2016 in Boston, Massachusetts, that is currently based in Brooklyn, New York.",
+    "descriptor": "American rock band"
   }
 }
