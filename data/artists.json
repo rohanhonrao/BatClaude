@@ -4882,7 +4882,7 @@
     "checkedAt": "2026-10-29T03:46:02.588Z"
   },
   "the binoculars": {
-    "checkedAt": "2026-10-29T03:46:05.489Z",
+    "checkedAt": "2026-12-13T10:59:44.566Z",
     "wiki": "https://en.wikipedia.org/wiki/National_Health",
     "blurb": "National Health were an English progressive rock band associated with the Canterbury scene.",
     "descriptor": "English progressive rock band"
@@ -4906,15 +4906,16 @@
     "descriptor": "Canadian-American cellist and composer"
   },
   "bettye lavette": {
-    "checkedAt": "2026-10-29T03:46:08.573Z",
-    "genres": [
-      "soul",
-      "r&b"
-    ],
-    "descriptor": "US artist"
+    "checkedAt": "2026-12-13T10:59:43.785Z",
+    "wiki": "https://en.wikipedia.org/wiki/Bettye_LaVette",
+    "blurb": "Bettye LaVette is an American soul singer who made her first record at sixteen, but achieved only intermittent fame until 2005, when her album I've Got My Own Hell to Raise was released to widespread critical acclaim, and was named on many ",
+    "descriptor": "American soul singer (born 1946)"
   },
   "mack keane": {
-    "checkedAt": "2026-10-29T03:46:10.457Z"
+    "checkedAt": "2026-12-13T10:59:44.007Z",
+    "wiki": "https://en.wikipedia.org/wiki/The_Keane_Brothers",
+    "blurb": "The Keane Brothers was an American pop music duo from 1976–82, composed of pre-teens, Tom Keane on piano and John Keane on drums.",
+    "descriptor": "American pop music duo"
   },
   "ali dineen": {
     "checkedAt": "2026-09-14T21:18:58.664Z",
@@ -9886,5 +9887,11 @@
     "wiki": "https://en.wikipedia.org/wiki/Model%2FActriz",
     "blurb": "Model/Actriz is an American rock band, formed in 2016 in Boston, Massachusetts, that is currently based in Brooklyn, New York.",
     "descriptor": "American rock band"
+  },
+  "connie diiamond": {
+    "checkedAt": "2026-12-13T10:59:42.734Z",
+    "wiki": "https://en.wikipedia.org/wiki/London_Hill",
+    "blurb": "Juliana Jonhope, known professionally as London Hill, is an American rapper.",
+    "descriptor": "American rapper"
   }
 }
