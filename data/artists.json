@@ -9893,5 +9893,87 @@
     "wiki": "https://en.wikipedia.org/wiki/London_Hill",
     "blurb": "Juliana Jonhope, known professionally as London Hill, is an American rapper.",
     "descriptor": "American rapper"
+  },
+  "mevius": {
+    "checkedAt": "2026-12-15T00:08:09.590Z",
+    "wiki": "https://en.wikipedia.org/wiki/Gr%C3%A9goire_De_M%C3%A9vius",
+    "blurb": "Baron Gregoire Gaston Marie Ghislain de Mevius is a Belgian rally driver active in the years 1988–2001.",
+    "descriptor": "Belgian rally driver (born 1962)"
+  },
+  "why another": {
+    "checkedAt": "2026-12-15T00:08:11.012Z",
+    "wiki": "https://en.wikipedia.org/wiki/Reel_Big_Fish",
+    "blurb": "Reel Big Fish is an American ska punk band from Los Alamitos, California, United States.",
+    "descriptor": "American ska punk band"
+  },
+  "the marc devine trio": {
+    "checkedAt": "2026-12-15T00:08:12.141Z",
+    "wiki": "https://en.wikipedia.org/wiki/Kevin_Morby",
+    "blurb": "Kevin Robert Morby is an American musician, singer, and songwriter.",
+    "descriptor": "American musician"
+  },
+  "sonido master": {
+    "checkedAt": "2026-12-15T00:08:13.402Z"
+  },
+  "disco tehran": {
+    "checkedAt": "2026-12-15T00:08:15.624Z"
+  },
+  "p funk north": {
+    "checkedAt": "2026-12-15T00:08:17.099Z"
+  },
+  "anna copa cabanna": {
+    "checkedAt": "2026-12-15T00:08:18.553Z"
+  },
+  "h pruz": {
+    "checkedAt": "2026-12-15T00:08:20.008Z",
+    "descriptor": "project of Hannah Pruzinsky"
+  },
+  "emily king": {
+    "checkedAt": "2026-12-15T00:08:21.498Z",
+    "genres": [
+      "jazz",
+      "soul"
+    ],
+    "descriptor": "US artist"
+  },
+  "ideasforconversations": {
+    "checkedAt": "2026-12-15T00:08:22.976Z"
+  },
+  "lsdxoxo": {
+    "checkedAt": "2026-12-15T00:08:24.431Z"
+  },
+  "pigeon nyc": {
+    "checkedAt": "2026-12-15T00:08:25.887Z"
+  },
+  "sects": {
+    "checkedAt": "2026-12-15T00:08:27.454Z"
+  },
+  "armen miran": {
+    "checkedAt": "2026-12-15T00:08:28.946Z"
+  },
+  "galcher lustwerk": {
+    "checkedAt": "2026-12-15T00:08:30.405Z"
+  },
+  "terrace martin": {
+    "checkedAt": "2026-12-15T00:08:31.863Z",
+    "wiki": "https://en.wikipedia.org/wiki/Terrace_Martin",
+    "blurb": "Terrace Jamahl Martin is an American musician, rapper, singer, and record producer.",
+    "descriptor": "American musician (born 1978)"
+  },
+  "abraham burton": {
+    "checkedAt": "2026-12-15T00:08:32.083Z",
+    "genres": [
+      "jazz",
+      "post-bop"
+    ],
+    "descriptor": "artist"
+  },
+  "kota the friend": {
+    "checkedAt": "2026-12-15T00:08:33.559Z",
+    "genres": [
+      "hip hop",
+      "avery marcel jones"
+    ],
+    "descriptor": "US artist"
   }
 }
