@@ -70,7 +70,7 @@
     "descriptor": "Puerto Rican singer and songwriter (born 1997)"
   },
   "vijay iyer": {
-    "checkedAt": "2026-09-10T00:20:11.019Z",
+    "checkedAt": "2026-12-15T18:18:00.553Z",
     "wiki": "https://en.wikipedia.org/wiki/Vijay_Iyer",
     "blurb": "Vijay Iyer is an American composer, pianist, bandleader, producer, writer, and professor based in New York City.",
     "descriptor": "American musical artist (born 1971)"
@@ -4937,10 +4937,7 @@
     "descriptor": "Led Zeppelin tribute band"
   },
   "patrick topping": {
-    "checkedAt": "2026-10-31T11:36:58.115Z",
-    "wiki": "https://en.wikipedia.org/wiki/Patrick_Topping",
-    "blurb": "Patrick Topping is an English DJ, music producer and the owner of the record label company Trick.",
-    "descriptor": "Musical artist"
+    "checkedAt": "2026-12-15T18:17:59.140Z"
   },
   "pop evil": {
     "checkedAt": "2026-09-16T15:59:35.440Z",
@@ -9975,5 +9972,85 @@
       "avery marcel jones"
     ],
     "descriptor": "US artist"
+  },
+  "amythyst kiah": {
+    "checkedAt": "2026-12-15T18:17:42.053Z",
+    "wiki": "https://en.wikipedia.org/wiki/Amythyst_Kiah",
+    "blurb": "Amythyst Kiah is an American singer-songwriter.",
+    "descriptor": "American singer-songwriter"
+  },
+  "rene marie": {
+    "checkedAt": "2026-12-15T18:17:43.513Z",
+    "wiki": "https://en.wikipedia.org/wiki/Ren%C3%A9_Marie",
+    "blurb": "René Marie is an American songwriter and jazz vocalist.",
+    "descriptor": "American singer-songwriter (born 1955)"
+  },
+  "shabazz palaces": {
+    "checkedAt": "2026-12-15T18:17:43.732Z",
+    "wiki": "https://en.wikipedia.org/wiki/Shabazz_Palaces",
+    "blurb": "Shabazz Palaces is an American experimental hip-hop project founded in Seattle in 2009 by rapper and producer Ishmael Butler.",
+    "descriptor": "American experimental hip-hop project"
+  },
+  "ari hoenig": {
+    "checkedAt": "2026-12-15T18:17:43.947Z",
+    "wiki": "https://en.wikipedia.org/wiki/Ari_Hoenig",
+    "blurb": "Ari Hoenig is an American jazz drummer, composer, and educator.",
+    "descriptor": "American jazz drummer (born 1973)"
+  },
+  "benny benack iii": {
+    "checkedAt": "2026-12-15T18:17:44.162Z",
+    "wiki": "https://en.wikipedia.org/wiki/Benny_Benack_III",
+    "blurb": "Ben Edward Benack III, also known as Benny Benack III, is an American jazz trumpeter, vocalist and composer.",
+    "descriptor": "American jazz trumpeter (born 1990)"
+  },
+  "imran khan": {
+    "checkedAt": "2026-12-15T18:17:44.378Z",
+    "wiki": "https://en.wikipedia.org/wiki/Imran_Khan_(singer)",
+    "blurb": "Imran Khan is a Dutch singer-songwriter and rapper, primarily associated with Punjabi-language music.",
+    "descriptor": "Dutch musician (born 1984)"
+  },
+  "roger sanchez": {
+    "checkedAt": "2026-12-15T18:17:44.700Z",
+    "wiki": "https://en.wikipedia.org/wiki/Roger_Sanchez",
+    "blurb": "Roger Sanchez is an American house DJ, remixer and producer.",
+    "descriptor": "American DJ and producer (born 1967)"
+  },
+  "joseph": {
+    "checkedAt": "2026-12-15T18:17:44.916Z",
+    "genres": [
+      "classical",
+      "austrian"
+    ],
+    "descriptor": "composer"
+  },
+  "reclining nude": {
+    "checkedAt": "2026-12-15T18:17:47.732Z"
+  },
+  "bruvvy": {
+    "checkedAt": "2026-12-15T18:17:49.145Z"
+  },
+  "matt pavolka": {
+    "checkedAt": "2026-12-15T18:17:50.561Z"
+  },
+  "el blachy": {
+    "checkedAt": "2026-12-15T18:17:51.978Z",
+    "descriptor": "artist"
+  },
+  "javier nero": {
+    "checkedAt": "2026-12-15T18:17:53.415Z"
+  },
+  "jonathan barber": {
+    "checkedAt": "2026-12-15T18:17:54.829Z"
+  },
+  "cut worms": {
+    "checkedAt": "2026-12-15T18:17:56.250Z",
+    "genres": [
+      "indie rock",
+      "garage rock"
+    ],
+    "descriptor": "Max Clarke"
+  },
+  "great balls of fire": {
+    "checkedAt": "2026-12-15T18:17:57.726Z"
   }
 }
