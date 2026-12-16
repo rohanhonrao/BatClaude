@@ -10052,5 +10052,17 @@
   },
   "great balls of fire": {
     "checkedAt": "2026-12-15T18:17:57.726Z"
+  },
+  "parquet courts": {
+    "checkedAt": "2026-12-16T20:47:29.527Z",
+    "wiki": "https://en.wikipedia.org/wiki/Parquet_Courts",
+    "blurb": "Parquet Courts is an American rock band from New York City that formed in 2010.",
+    "descriptor": "American rock band"
+  },
+  "young sick": {
+    "checkedAt": "2026-12-16T20:47:29.850Z",
+    "wiki": "https://en.wikipedia.org/wiki/Young_%26_Sick",
+    "blurb": "Young & Sick is an American music and art project by Dutch artist Nick van Hofwegen.",
+    "descriptor": "Musical artist"
   }
 }
