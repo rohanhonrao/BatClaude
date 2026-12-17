@@ -5033,10 +5033,7 @@
     "descriptor": "Irish folk singer, songwriter, and producer (born 1967)"
   },
   "the rock and roll playhouse": {
-    "checkedAt": "2026-11-02T03:42:24.768Z",
-    "wiki": "https://en.wikipedia.org/wiki/Cliff_Martinez",
-    "blurb": "Cliff Robert Martinez is an American musician and composer.",
-    "descriptor": "American musician and composer"
+    "checkedAt": "2026-12-17T04:09:46.470Z"
   },
   "dan pugach nonet": {
     "checkedAt": "2026-11-02T03:42:25.464Z",
@@ -5078,17 +5075,13 @@
     "descriptor": "American singer-songwriter"
   },
   "the motortown all stars": {
-    "checkedAt": "2026-11-02T03:42:33.845Z"
+    "checkedAt": "2026-12-17T04:09:41.810Z"
   },
   "edna s goldfish": {
-    "checkedAt": "2026-11-02T03:42:35.330Z",
-    "genres": [
-      "ska punk"
-    ],
-    "descriptor": "US group"
+    "checkedAt": "2026-12-17T04:09:43.274Z"
   },
   "hilary gardner": {
-    "checkedAt": "2026-11-02T03:42:40.308Z",
+    "checkedAt": "2026-12-17T04:09:44.740Z",
     "descriptor": "artist"
   },
   "first day back": {
@@ -10064,5 +10057,36 @@
     "wiki": "https://en.wikipedia.org/wiki/Young_%26_Sick",
     "blurb": "Young & Sick is an American music and art project by Dutch artist Nick van Hofwegen.",
     "descriptor": "Musical artist"
+  },
+  "rodney jones": {
+    "checkedAt": "2026-12-17T04:09:33.239Z",
+    "wiki": "https://en.wikipedia.org/wiki/Aslan_(band)",
+    "blurb": "Aslan are an Irish rock band from Dublin who formed in 1982.",
+    "descriptor": "Irish rock band"
+  },
+  "alex tremblay": {
+    "checkedAt": "2026-12-17T04:09:34.007Z",
+    "wiki": "https://en.wikipedia.org/wiki/Mike_Smith_(actor)",
+    "blurb": "Michael Edwin Smith is a Canadian actor, screenwriter, comedian, and musician.",
+    "descriptor": "Canadian actor and musician"
+  },
+  "nabat isles": {
+    "checkedAt": "2026-12-17T04:09:34.606Z",
+    "wiki": "https://en.wikipedia.org/wiki/Festival_of_New_Trumpet_Music",
+    "blurb": "The Festival of New Trumpet Music is a nonprofit organization founded by jazz trumpeter Dave Douglas to encourage aspiring trumpeters."
+  },
+  "tardo hammer trio": {
+    "checkedAt": "2026-12-17T04:09:37.029Z"
+  },
+  "girls of the internet": {
+    "checkedAt": "2026-12-17T04:09:38.854Z"
+  },
+  "tim berne": {
+    "checkedAt": "2026-12-17T04:09:40.321Z",
+    "genres": [
+      "jazz",
+      "avant-garde jazz"
+    ],
+    "descriptor": "US jazz saxophonist"
   }
 }
