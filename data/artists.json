@@ -3679,10 +3679,7 @@
     "descriptor": "singer-songwriter from Burlington, VT"
   },
   "guster": {
-    "checkedAt": "2026-10-25T02:42:18.782Z",
-    "wiki": "https://en.wikipedia.org/wiki/Guster",
-    "blurb": "Guster is an American alternative rock band formed in Somerville, Massachusetts.",
-    "descriptor": "American alternative rock band"
+    "checkedAt": "2026-12-18T03:31:12.479Z"
   },
   "mason jennings": {
     "checkedAt": "2026-10-25T02:42:46.328Z",
@@ -3959,7 +3956,7 @@
     "descriptor": "US artist"
   },
   "dark star orchestra": {
-    "checkedAt": "2026-10-25T10:33:21.519Z",
+    "checkedAt": "2026-12-18T03:31:13.893Z",
     "genres": [
       "rock",
       "psychedelic rock"
@@ -5473,10 +5470,12 @@
     "descriptor": "American electronic music producer and DJ"
   },
   "lennon stella": {
-    "checkedAt": "2026-10-04T11:43:51.935Z",
-    "wiki": "https://en.wikipedia.org/wiki/Lennon_Stella",
-    "blurb": "Lennon Ray Louise Stella is a Canadian singer and actress.",
-    "descriptor": "Canadian singer and actress (born 1999)"
+    "checkedAt": "2026-12-18T03:31:15.330Z",
+    "genres": [
+      "rock",
+      "pop"
+    ],
+    "descriptor": "CA artist"
   },
   "the blaze": {
     "checkedAt": "2026-10-04T11:43:52.151Z",
@@ -6683,10 +6682,8 @@
     "descriptor": "American rock band"
   },
   "adam pascal": {
-    "checkedAt": "2026-11-03T00:25:09.409Z",
-    "wiki": "https://en.wikipedia.org/wiki/Hilotrons",
-    "blurb": "Hilotrons is a Canadian indie pop band from Ottawa, Ontario.",
-    "descriptor": "Canadian indie pop band"
+    "checkedAt": "2026-12-18T03:31:10.922Z",
+    "descriptor": "US artist"
   },
   "giveon": {
     "checkedAt": "2026-11-03T22:49:43.411Z",
@@ -10088,5 +10085,145 @@
       "avant-garde jazz"
     ],
     "descriptor": "US jazz saxophonist"
+  },
+  "ilhan saferali": {
+    "checkedAt": "2026-12-18T03:30:30.865Z"
+  },
+  "keyshia cole": {
+    "checkedAt": "2026-12-18T03:30:33.038Z",
+    "wiki": "https://en.wikipedia.org/wiki/Keyshia_Cole",
+    "blurb": "Keyshia Myeshia Cole is an American singer, songwriter, and television personality.",
+    "descriptor": "American singer (born 1981)"
+  },
+  "high june": {
+    "checkedAt": "2026-12-18T03:30:33.250Z",
+    "wiki": "https://en.wikipedia.org/wiki/Jim_Gordon_(musician)",
+    "blurb": "James Beck Gordon was an American musician, songwriter and convicted murderer.",
+    "descriptor": "American musician and convicted murderer (1945–2023)"
+  },
+  "tim hagans": {
+    "checkedAt": "2026-12-18T03:30:34.120Z",
+    "wiki": "https://en.wikipedia.org/wiki/Tim_Hagans",
+    "blurb": "Tim Hagans is an American jazz trumpeter, arranger, and composer.",
+    "descriptor": "American jazz trumpeter, arranger, and composer"
+  },
+  "chamber": {
+    "checkedAt": "2026-12-18T03:30:34.332Z",
+    "wiki": "https://en.wikipedia.org/wiki/Musical_ensemble",
+    "blurb": "A musical ensemble, also known as a music group, musical group, or band, is a group of people who perform instrumental and/or vocal music, with the ensemble typically known by a distinct name.",
+    "descriptor": "Instrumental and/or vocal music group"
+  },
+  "chuyin": {
+    "checkedAt": "2026-12-18T03:30:34.675Z"
+  },
+  "colby": {
+    "checkedAt": "2026-12-18T03:30:36.088Z"
+  },
+  "remy le boeuf": {
+    "checkedAt": "2026-12-18T03:30:37.501Z"
+  },
+  "baptiste trotignon trio": {
+    "checkedAt": "2026-12-18T03:30:38.916Z",
+    "genres": [
+      "jazz"
+    ]
+  },
+  "clever": {
+    "checkedAt": "2026-12-18T03:30:40.352Z"
+  },
+  "petit biscuit": {
+    "checkedAt": "2026-12-18T03:30:41.764Z"
+  },
+  "a j croce": {
+    "checkedAt": "2026-12-18T03:30:43.178Z",
+    "descriptor": "US artist"
+  },
+  "codeine": {
+    "checkedAt": "2026-12-18T03:30:44.621Z"
+  },
+  "dolphin love": {
+    "checkedAt": "2026-12-18T03:30:46.030Z"
+  },
+  "izzy escobar": {
+    "checkedAt": "2026-12-18T03:30:47.445Z"
+  },
+  "arin ray": {
+    "checkedAt": "2026-12-18T03:30:48.858Z",
+    "genres": [
+      "r&b",
+      "alternative r&b"
+    ],
+    "descriptor": "producer"
+  },
+  "1tbsp": {
+    "checkedAt": "2026-12-18T03:30:50.383Z"
+  },
+  "bell x1": {
+    "checkedAt": "2026-12-18T03:30:51.794Z"
+  },
+  "eric bellinger": {
+    "checkedAt": "2026-12-18T03:30:53.209Z",
+    "genres": [
+      "r&b",
+      "contemporary r&b"
+    ],
+    "descriptor": "US artist"
+  },
+  "joan la barbara": {
+    "checkedAt": "2026-12-18T03:30:54.703Z"
+  },
+  "seong jin cho": {
+    "checkedAt": "2026-12-18T03:30:56.119Z"
+  },
+  "trophy wife": {
+    "checkedAt": "2026-12-18T03:30:57.542Z"
+  },
+  "winona fighter": {
+    "checkedAt": "2026-12-18T03:30:58.955Z",
+    "genres": [
+      "punk rock"
+    ],
+    "descriptor": "group"
+  },
+  "zingara": {
+    "checkedAt": "2026-12-18T03:31:00.391Z",
+    "genres": [
+      "dubstep"
+    ],
+    "descriptor": "dubstep"
+  },
+  "dei v": {
+    "checkedAt": "2026-12-18T03:31:05.056Z",
+    "wiki": "https://en.wikipedia.org/wiki/Dei_V",
+    "blurb": "David Gerardo Rivera Juarbe, known professionally as Dei V, is a Puerto Rican rapper, singer and songwriter.",
+    "descriptor": "Puerto Rican rapper (born 1995)"
+  },
+  "eli fur": {
+    "checkedAt": "2026-12-18T03:31:05.268Z",
+    "wiki": "https://en.wikipedia.org/wiki/Eli_%26_Fur",
+    "blurb": "Eli & Fur are a DJ and electronic music producer duo comprising Eliza Noble and Jennifer Skillman, hailing from London, England.",
+    "descriptor": "English DJ duo"
+  },
+  "slothrust": {
+    "checkedAt": "2026-12-18T03:31:05.527Z",
+    "wiki": "https://en.wikipedia.org/wiki/Slothrust",
+    "blurb": "Slothrust is an American alternative rock band from Boston, Massachusetts, formed in 2010.",
+    "descriptor": "American alternate rock band"
+  },
+  "the dreadnoughts": {
+    "checkedAt": "2026-12-18T03:31:05.741Z",
+    "wiki": "https://en.wikipedia.org/wiki/The_Dreadnoughts",
+    "blurb": "The Dreadnoughts are a Canadian folk punk band from Vancouver.",
+    "descriptor": "Canadian folk-punk band"
+  },
+  "robert randolph": {
+    "checkedAt": "2026-12-18T03:31:05.971Z",
+    "descriptor": "US artist"
+  },
+  "swervedriver": {
+    "checkedAt": "2026-12-18T03:31:08.059Z"
+  },
+  "hurray for the riff raff": {
+    "checkedAt": "2026-12-18T03:31:09.497Z"
   }
 }
