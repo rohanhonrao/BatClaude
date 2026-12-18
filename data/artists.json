@@ -1867,7 +1867,7 @@
     "descriptor": "American electronic pop duo"
   },
   "bodega": {
-    "checkedAt": "2026-09-10T01:01:03.826Z",
+    "checkedAt": "2026-12-18T11:59:16.035Z",
     "wiki": "https://en.wikipedia.org/wiki/Per_Husby",
     "blurb": "Per Husby is a Norwegian jazz pianist, composer, teacher, civil engineer, and orchestra leader.",
     "descriptor": "Norwegian jazz musician, teacher, and civil engineer"
@@ -10225,5 +10225,11 @@
   },
   "hurray for the riff raff": {
     "checkedAt": "2026-12-18T03:31:09.497Z"
+  },
+  "markus schulz": {
+    "checkedAt": "2026-12-18T11:59:15.765Z",
+    "wiki": "https://en.wikipedia.org/wiki/Markus_Schulz",
+    "blurb": "Markus Schulz is a German DJ and record producer based in Miami, Florida.",
+    "descriptor": "German DJ and producer (born 1975)"
   }
 }
