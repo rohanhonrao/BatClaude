@@ -566,14 +566,6 @@ h3 { font-size: 15px; font-weight: 600; }
   color: var(--muted); transition: background .16s var(--ease), color .16s var(--ease);
 }
 .header-btn { width: 36px; height: 36px; font-size: 16px; }
-/* A bottle with no reference data is otherwise invisible — the monogram looks
-   deliberate. This dot is the only signal that research is outstanding. */
-.header-btn.has-dot { position: relative; }
-.header-btn.has-dot::after {
-  content: ''; position: absolute; top: 5px; right: 5px;
-  width: 7px; height: 7px; border-radius: 50%;
-  background: var(--gold, #c9a227); box-shadow: 0 0 0 2px var(--bg, #0d0d0f);
-}
 .header-btn:active, .mini-btn:active { background: var(--surface-3); color: var(--text); }
 
 /* --- Segmented + chips --------------------------------------------------- */
@@ -732,10 +724,6 @@ select.input { width: 100%; max-width: 100%; text-overflow: ellipsis; padding-ri
   border-radius: var(--radius); padding: 13px 14px; margin-bottom: 16px; }
 .update-card b { font-weight: 600; font-size: 14px; }
 .update-card i.ti { color: var(--accent); }
-
-/* --- Concert blurb ------------------------------------------------------- */
-.blurb { font-size: 13.5px; line-height: 1.55; color: var(--muted); margin: 0 0 14px;
-  padding-left: 11px; border-left: 2px solid var(--line); }
 
 /* ==========================================================================
    Cash-flow wheel — one screen, one scroller.
@@ -1061,9 +1049,6 @@ select.input { width: 100%; max-width: 100%; text-overflow: ellipsis; padding-ri
 .j-mbar > span { display: block; height: 100%; background: var(--accent); border-radius: 4px; }
 .j-mamt { min-width: 74px; text-align: right; font-size: 13px; font-variant-numeric: tabular-nums; }
 
-/* --- Concerts: paged list ------------------------------------------------- */
-.c-more { text-align: center; padding: 18px 0 8px; }
-
 /* --- Joint: category drill-down ------------------------------------------ */
 /* Category rows in every summary are tappable; the chevron says so. */
 .j-cat-row .j-cat-chev { flex: none; margin-left: 6px; font-size: 16px; }
@@ -1081,153 +1066,3 @@ select.input { width: 100%; max-width: 100%; text-overflow: ellipsis; padding-ri
    scroll past the summary and every expense to reach it. It now lives under the
    balance, sharing a row with Settle up (or alone when you're square). */
 .j-actions .btn { flex: 1; margin-top: 0; min-width: 0; }
-
-/* --- Alcove: the perfume collection -------------------------------------- */
-
-.al-row .al-right { text-align: right; flex: none; }
-.al-status { font-size: 10px; text-transform: uppercase; letter-spacing: .06em; padding: 2px 7px;
-  border-radius: 6px; white-space: nowrap; }
-.al-status.have { background: rgba(99,201,154,.14); color: var(--green); }
-.al-status.want { background: var(--surface-3); color: var(--muted); }
-
-/* A dupe claim is the user's belief until something confirms it, so the
-   unconfirmed state is styled as a hedge rather than a fact. */
-.al-dupe { font-style: italic; opacity: .85; }
-.al-dupe.ok { font-style: normal; color: var(--green); opacity: 1; }
-
-.al-auth { font-size: 10px; text-transform: uppercase; letter-spacing: .05em; padding: 1px 6px; border-radius: 5px; }
-.al-auth.ok  { background: rgba(99,201,154,.15); color: var(--green); }
-.al-auth.mid { background: var(--surface-3); color: var(--muted); }
-.al-auth.bad { background: rgba(232,105,95,.15); color: var(--red); }
-
-.al-best { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; font-size: 13px;
-  padding: 10px 14px; border-radius: 12px; background: var(--surface-2); margin-bottom: 10px; }
-
-.alert.ok { background: rgba(99,201,154,.12); border: 1px solid rgba(99,201,154,.36); color: #9fe0c0; }
-/* Only four short chips, and they are the main filter — wrap them so "Unisex"
-   is visible rather than hidden behind a horizontal swipe. */
-.al-genders { flex-wrap: wrap; overflow-x: visible; }
-
-/* --- Alcove: reference data from the daily routine ------------------------ */
-/* Visually distinct from the user's own fields: this is what research found,
-   not what they recorded, and the two must never look interchangeable. */
-.al-ref { border: 1px solid var(--line); border-radius: 13px; padding: 13px 14px; margin-top: 10px;
-  background: linear-gradient(180deg, rgba(233,228,218,.04), transparent); }
-.al-ref-head { display: flex; align-items: center; justify-content: space-between; gap: 8px;
-  font-size: 11px; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); margin-bottom: 8px; }
-.al-ref-row { font-size: 13px; line-height: 1.45; margin-top: 6px; }
-.al-ref-row .lbl { color: var(--muted); }
-.al-ref-review { font-size: 13px; line-height: 1.5; margin-top: 8px; color: var(--text); }
-.al-ref a { color: var(--accent); text-decoration: none; }
-.al-ref .stale { color: var(--muted); font-size: 11px; }
-.chip.mini { padding: 3px 9px; font-size: 11px; }
-/* .alert is a flex row, so its text must be ONE child — bare text nodes and
-   <b> each became their own flex item and wrapped into ragged columns. */
-.alert > span { min-width: 0; }
-.alert a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
-/* Alcove: research hand-off. The app cannot do the lookup itself (static page,
-   and no token may ship in a public app), so the button hands off a prompt. */
-.al-ref-cta { margin-top: 10px; }
-.al-research-note { font-size: 12px; color: var(--muted); line-height: 1.5; }
-.al-fallback > summary { font-size: 12px; color: var(--muted); cursor: pointer; padding: 10px 0; list-style: none; }
-.al-fallback > summary::-webkit-details-marker { display: none; }
-.al-fallback > summary::before { content: '\203A'; display: inline-block; margin-right: 6px; transition: transform .15s; }
-.al-fallback[open] > summary::before { transform: rotate(90deg); }
-.al-paste { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; }
-
-/* --- Alcove: the shelf ---------------------------------------------------- */
-/* A collection should look like a collection, so Collected and Coveted are
-   shelves of bottles rather than rows of text. */
-/* The Collected shelf. The card chrome is deliberately gone: the bottle shots
-   are keyed onto the same near-black ground the page uses (see
-   scripts/darken-bottle-shots.ps1), so a border and a raised panel around each
-   one would draw a box around something meant to float. What is left is the
-   bottle, its name, and air. */
-.al-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px 11px; margin-top: 16px; }
-.al-tile { position: relative; display: block; width: 100%; text-align: left; padding: 0;
-  background: none; border: 0; border-radius: 14px; overflow: hidden;
-  transition: transform .18s var(--ease); }
-.al-tile:active { transform: scale(.97); }
-
-/* Matches the rim colour the shots are composited onto, so the photograph has
-   no visible edge — it dissolves into the page instead of sitting in a frame.
-   Keep this in step with EdgeR/G/B in scripts/darken-bottle-shots.ps1. */
-.al-shot { position: relative; aspect-ratio: 3 / 4; width: 100%; overflow: hidden;
-  background: #0A0A0B; border-radius: 12px; }
-.al-shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
-/* A hairline of light down the top edge, the way a bottle catches a studio key
-   light. Inset so it reads as sheen on the image rather than a border. */
-.al-shot::after { content: ''; position: absolute; inset: 0; border-radius: 12px; pointer-events: none;
-  box-shadow: inset 0 1px 0 rgba(233,228,218,.07), inset 0 -36px 44px -32px rgba(0,0,0,.8); }
-
-/* Fallback when there is no photograph: a monogram, generated from the name so
-   it is stable per bottle. Deliberate-looking beats a broken image icon. */
-.al-mono { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
-  font-family: 'Cinzel', Georgia, serif; font-size: 34px; letter-spacing: .06em; color: rgba(233,228,218,.82); }
-.al-mono::after { content: ''; position: absolute; inset: 0; box-shadow: inset 0 -40px 50px -30px rgba(0,0,0,.65); }
-
-/* Cinzel is already bundled for the wordmark; using it for the bottle names ties
-   the shelf to the ALCOVE masthead and reads like a label rather than a list. */
-.al-tile-body { padding: 9px 2px 0; }
-/* Two lines are reserved whether or not the name needs them, so the house and
-   badges land on the same baseline across a row. Ragged rows are the fastest
-   way to make a grid look accidental. */
-.al-tile-name { font-family: 'Cinzel', Georgia, serif; font-weight: 600; font-size: 12.5px;
-  line-height: 1.3; letter-spacing: .02em; color: var(--text); min-height: 2.6em;
-  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.al-tile-house { font-size: 9.5px; color: var(--gold-dim); text-transform: uppercase; letter-spacing: .12em;
-  margin-top: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; opacity: .75; }
-.al-tile-badges { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 7px; }
-/* Default badge is bare text, not a pill. The wear is already a filter at the
-   top of the screen, so a grey chip per tile was repeating a control as
-   decoration. Only the badges that carry news — a dupe, a price, missing
-   research — get any weight. */
-.al-badge { font-size: 9px; text-transform: uppercase; letter-spacing: .09em; padding: 0;
-  border-radius: 5px; background: none; color: var(--muted); opacity: .62; }
-.al-badge.dupe { background: none; color: var(--gold); opacity: .85; }
-.al-badge.dupe.ok { background: none; color: var(--green); opacity: .9; }
-.al-badge.price { background: none; color: var(--text); opacity: 1;
-  font-family: 'Cinzel', Georgia, serif; letter-spacing: .04em; font-size: 10.5px; }
-.al-badge.none { background: none; color: var(--muted); opacity: .5; font-style: italic;
-  text-transform: none; letter-spacing: .02em; }
-/* "Add your own photograph." It is a shortcut, not a status worth announcing —
-   most bottles legitimately wear the catalogue shot — so it sits at low opacity
-   and only asserts itself on press. A lit chip on every tile was reading as a
-   badge of something wrong. */
-.al-tile-flag { position: absolute; top: 7px; right: 7px; width: 24px; height: 24px; border-radius: 50%;
-  display: flex; align-items: center; justify-content: center; font-size: 12px;
-  background: rgba(10,10,11,.35); backdrop-filter: blur(6px);
-  color: var(--gold); opacity: .28; transition: opacity .16s var(--ease); }
-.al-tile:active .al-tile-flag, .al-tile-flag:active { opacity: .95; }
-.al-photo-row { display: flex; gap: 14px; align-items: center; margin-bottom: 14px; }
-.al-photo-prev { position: relative; width: 84px; height: 112px; flex: none; border-radius: 12px;
-  overflow: hidden; background: var(--surface-2); }
-.al-photo-prev img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.al-photo-prev .al-mono { font-size: 24px; }
-.al-photo-actions { display: flex; flex-direction: column; gap: 8px; min-width: 0; flex: 1; }
-.al-photo-actions .btn { margin-top: 0; }
-/* The collection is the point, so the chrome above it stays thin: counts ride
-   on the shelf switch, Add moves into the header, and the wear filter is one
-   scrolling row rather than two wrapped ones. */
-.al-seg-n { font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; margin-left: 2px; }
-.seg button.active .al-seg-n { color: var(--text); }
-.al-genders { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
-.al-genders::-webkit-scrollbar { display: none; }
-.al-genders .chip { flex: none; }
-/* Three across: the tile text has to come down with it or the cards crowd. */
-.al-grid .al-tile { border-radius: 13px; }
-.al-grid .al-tile-body { padding: 7px 8px 9px; }
-.al-grid .al-tile-name { font-size: 12px; line-height: 1.2; }
-.al-grid .al-tile-house { font-size: 9px; margin-top: 2px; letter-spacing: .05em; }
-.al-grid .al-tile-badges { gap: 3px; margin-top: 5px; }
-.al-grid .al-badge { font-size: 8.5px; padding: 1px 4px; }
-.al-grid .al-mono { font-size: 24px; }
-.al-grid .al-tile-flag { width: 21px; height: 21px; font-size: 11px; top: 6px; right: 6px; }
-/* Grid items stretch to the tallest in the row by default, which was stretching
-   each tile's photo to a different height and fighting its aspect ratio. Make
-   the tile a column so only the text block absorbs the slack. */
-.al-tile { display: flex; flex-direction: column; }
-.al-shot { flex: none; }
-.al-tile-body { flex: 1; }
-/* A long dupe name wrapping to two lines was the other source of ragged rows. */
-.al-badge { max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }

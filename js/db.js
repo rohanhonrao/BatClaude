@@ -27,9 +27,14 @@ const STORES = {
   jointMeta: 'id',        // single record id='config': {basis:'gross'|'net', updatedAt}
   // --- Slate: personal tasks (deliberately NOT synced) ---
   todos: 'id',            // {id, title, notes, due, priority 0-2, done, doneAt, repeat, order, createdAt, updatedAt}
-  // --- Alcove: the perfume collection (personal, NOT synced) ---
-  // sellers[] is nested rather than its own store: nothing ever queries a
-  // seller independently of the perfume it belongs to.
+  // --- DORMANT: Alcove (perfume collection) was removed from the app, but this
+  // store stays on purpose. The user's bottles are still in it on their phone,
+  // exportAll() backs up every store in this list, and a rebuilt module should
+  // find its data waiting. Removing the line would not delete anything from the
+  // device (onupgradeneeded only creates) — it would just drop the bottles from
+  // backups and make importAll() ignore them. Do not tidy it away.
+  // sellers[] was nested rather than its own store: nothing ever queried a
+  // seller independently of the perfume it belonged to.
   perfumes: 'id',         // {id, name, house, concentration, kind:'original'|'dupe', dupeOf, dupeConfirmed,
                           //  gender:'masculine'|'feminine'|'unisex', status:'collected'|'coveted', notes,
                           //  sellers:[{id, name, kind:'bottle'|'decant', price, size, url,

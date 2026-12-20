@@ -1,5 +1,5 @@
 // sw.js — offline cache. Bump CACHE when you change app files.
-const CACHE = 'sanctum-v59';
+const CACHE = 'sanctum-v60';
 const ASSETS = [
   './',
   './index.html',
@@ -33,15 +33,11 @@ const ASSETS = [
   './js/docs.js',
   './js/household.js',
   './js/sync.js',
-  './js/concerts.js',
   './js/joint.js',
   './js/hearth.js',
   './js/todos.js',
-  './js/alcove.js',
-  './data/perfumes.json',
   './js/when.js',
   './js/split.js',
-  './data/concerts-nynj.json',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/icon-maskable-192.png',
