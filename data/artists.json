@@ -10269,5 +10269,33 @@
     "wiki": "https://en.wikipedia.org/wiki/El_Chaval_de_la_Bachata",
     "blurb": "Linar Espinal, better known as El Chaval de la Bachata, is a Dominican musician, singer, composer and producer.",
     "descriptor": "Dominican musician and producer (born 1978)"
+  },
+  "eden har gil": {
+    "checkedAt": "2026-12-20T21:06:47.818Z",
+    "wiki": "https://en.wikipedia.org/wiki/List_of_R%26B_musicians",
+    "blurb": "A global, multilingual list of rhythm and blues and contemporary R&B musicians recognized via popular R&B genres as songwriters, instrumentalists, vocalists, mixing engineers, and for musical composition and record production."
+  },
+  "risqu": {
+    "checkedAt": "2026-12-20T21:06:50.377Z",
+    "wiki": "https://en.wikipedia.org/wiki/Charanga_(Spain)",
+    "blurb": "A Charanga is a small amateur marching band with wind and percussion instruments that plays festivals mainly in Northern Spain, Aragon, Basque Country, Castilla-La Mancha, Castilla y León and the Valencian Community.",
+    "descriptor": "Spanish wind/percussion amateur marching band"
+  },
+  "soft spot": {
+    "checkedAt": "2026-12-20T21:06:51.001Z",
+    "wiki": "https://en.wikipedia.org/wiki/If_We've_Ever_Needed_You",
+    "blurb": "\"If We've Ever Needed You\" is a song written and performed by contemporary Christian band Casting Crowns from their 2009 album Until the Whole World Hears.",
+    "descriptor": "2010 single by Casting Crowns"
+  },
+  "tarantinosnyc": {
+    "checkedAt": "2026-12-20T21:06:51.840Z"
+  },
+  "the knocks": {
+    "checkedAt": "2026-12-20T21:06:54.438Z",
+    "genres": [
+      "electronic",
+      "synthpop"
+    ],
+    "descriptor": "US electronic music duo; Ben Ruttner & James Patterson"
   }
 }
