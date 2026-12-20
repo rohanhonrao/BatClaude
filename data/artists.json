@@ -10257,5 +10257,17 @@
   "couch dog": {
     "checkedAt": "2026-12-19T03:20:13.145Z",
     "descriptor": "group"
+  },
+  "chris luquette": {
+    "checkedAt": "2026-12-20T11:35:11.809Z",
+    "wiki": "https://en.wikipedia.org/wiki/Frank_Solivan",
+    "blurb": "Frank Larry Solivan is an American mandolinist, recording artist, composer, and leader of the progressive bluegrass band Dirty Kitchen.",
+    "descriptor": "Musical artist"
+  },
+  "luis miguel del amargue": {
+    "checkedAt": "2026-12-20T11:35:13.093Z",
+    "wiki": "https://en.wikipedia.org/wiki/El_Chaval_de_la_Bachata",
+    "blurb": "Linar Espinal, better known as El Chaval de la Bachata, is a Dominican musician, singer, composer and producer.",
+    "descriptor": "Dominican musician and producer (born 1978)"
   }
 }
