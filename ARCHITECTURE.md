@@ -571,7 +571,12 @@ Rules learned the hard way:
   verification) moved into `lucius.md`. `.claude/settings.json` makes Lucius the
   default agent here so ordinary sessions behave as before. **Personal data for
   Alfred, Oracle and Gordon goes in `private/` (gitignored)** — the repo is
-  served by Pages, so anything committed is potentially public.
+  served by Pages, so anything committed is potentially public. **`private/`
+  is backed up to Google Drive** (Drive for Desktop, "Computers" → My Laptop),
+  Gordon's folder included, by the user's choice. This is separate from the
+  app: **Sanctum itself still sends nothing to Drive** and the §1 network-calls
+  table is unchanged. Local is the source of truth; keep account numbers and
+  tax IDs out of Gordon's files.
 
 ---
 

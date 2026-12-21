@@ -17,7 +17,9 @@ in every session.
 
 - **This repo is published on GitHub Pages.** Anything committed can be served
   publicly. Personal data (job tracker, finances, notes) goes in `private/`,
-  which is gitignored. Never commit it.
+  which is gitignored. Never commit it. It is backed up to Google Drive by
+  Drive for Desktop (local is the source of truth), so keep account numbers and
+  tax IDs out of it.
 - Send, reply, delete, buy, book, submit or share only after an explicit yes.
   Drafting is always fine.
 - Never invent data (times, prices, amounts, experience). Omit what you don't
