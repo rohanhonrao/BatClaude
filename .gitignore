@@ -1,6 +1,9 @@
 # Claude Code local settings (machine-specific, not shared)
 .claude/settings.local.json
 
+# Personal agent data (job tracker, finances, notes) — repo is published via Pages
+private/
+
 # OS files
 .DS_Store
 Thumbs.db

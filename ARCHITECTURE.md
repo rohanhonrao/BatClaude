@@ -561,6 +561,17 @@ Rules learned the hard way:
   workflow), but the **`perfumes` store was kept** so the user's bottles survive
   on their phone and in backups. Recoverable from git at `2cc1a00`. The lessons
   are preserved in section 14; **read it before rebuilding either module.**
+- **Four flat agents, not an org chart** (20 Dec 2026). Work in this repo is
+  split across **Lucius** (apps, this repo's code and docs), **Alfred**
+  (personal ops), **Oracle** (job search) and **Gordon** (money and records),
+  defined in `.claude/agents/`. The user chose peers over a chief-of-staff
+  router, and no handoff files, because routing and coordination cost tokens.
+  Each agent reads only its own file; the root `CLAUDE.md` is deliberately
+  short because every agent loads it. This file's rules (docs, shipping,
+  verification) moved into `lucius.md`. `.claude/settings.json` makes Lucius the
+  default agent here so ordinary sessions behave as before. **Personal data for
+  Alfred, Oracle and Gordon goes in `private/` (gitignored)** — the repo is
+  served by Pages, so anything committed is potentially public.
 
 ---
 
