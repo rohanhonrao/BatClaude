@@ -1,7 +1,9 @@
 # Sanctum — architecture & working notes
 
-Living reference for the app. **Read this first in any new session.** It records
-not just what exists but *why*, and the traps that have already cost real time.
+Living reference for the app. **Start with [PASSPORT.md](PASSPORT.md)** — a short
+map that points to the sections you need — then read those, not the whole file.
+This records not just what exists but *why*, and the traps that have already
+cost real time.
 
 - **Live:** https://rohanhonrao.github.io/BatClaude/
 - **Repo:** `rohanhonrao/BatClaude` (public; contains only app code — never user data)
@@ -577,6 +579,11 @@ Rules learned the hard way:
   app: **Sanctum itself still sends nothing to Drive** and the §1 network-calls
   table is unchanged. Local is the source of truth; keep account numbers and
   tax IDs out of Gordon's files.
+- **`PASSPORT.md` is the entry point for Lucius** (20 Dec 2026): a ~120-line map
+  (identity, modules, non-negotiables, which section to open, history, open
+  threads) so a session reads that instead of this whole file. It deliberately
+  holds no detail of its own — it points here — so it can't drift far; updating
+  it is a Rule 1 row in `lucius.md`.
 
 ---
 
